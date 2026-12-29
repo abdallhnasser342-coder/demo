@@ -1,82 +1,130 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>دار العقارية · عقارات</title><meta name="description" content="دار العقارية · عقارات · القاهرة الجديدة">
-<meta name="theme-color" content="#fdf6f7"><style>:root{--bg:#fdf6f7;--ink:#2b1218;--dim:#6a4a52;--ac:#9f1239;--soft:#f7e3e8;--ln:#6a4a5233;--ln2:#efd3db;--card:#f7e3e8}
+<title>دار العقارية · وحدات للبيع والإيجار</title><meta name="description" content="دار العقارية في المعادي: شقق ومكاتب للبيع والإيجار بمساحات وأسعار، وطلب معاينة.">
+<meta name="theme-color" content="#faf6f2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.78;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#faf6f2;color:#2a1f1a;font-family:"Cairo",-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.75;padding-bottom:96px;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
-h1{font-size:clamp(30px,7.4vw,50px);line-height:1.16;letter-spacing:-.02em}
-h2{font-size:clamp(21px,4.8vw,28px);line-height:1.15;letter-spacing:-.02em}
-h3{font-size:18px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
-p{margin:0;max-width:58ch;text-wrap:pretty}
-.w{max-width:940px;margin:0 auto;padding:0 20px}
-.card{border-radius:14px;border:1px solid var(--ln);background:var(--card);margin-top:-28px;position:relative;z-index:2}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:10px;background:var(--ac);color:var(--bg);font-weight:800;font-size:16.5px}
-.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ln2)}
-.btn svg{width:18px;height:18px;fill:currentColor}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.rib{background:var(--soft);font-size:12.5px;padding:7px 0;text-align:center;color:var(--ink)}
-.rib a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln);backdrop-filter:blur(8px)}
-.hd .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
-.bn{font-weight:800;font-size:17.5px;letter-spacing:-.02em}
-.bn span{display:block;font-size:12px;font-weight:600;color:var(--dim);letter-spacing:0}
-.nv{display:flex;gap:4px;overflow-x:auto;padding:0 0 9px;scrollbar-width:none}
+img,svg{max-width:100%}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.02em;font-weight:900;text-wrap:balance;font-family:"cairo",sans-serif}
+h1{font-size:clamp(32px,8.6vw,56px)}
+h2{font-size:clamp(22px,5.4vw,31px)}
+h3{font-size:18px;line-height:1.4}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+.w{max-width:960px;margin:0 auto;padding:0 18px}
+.wide{max-width:1120px;margin:0 auto;padding:0 18px}
+.rib{background:#7a2f22;color:#ffffff;font-size:12.5px;font-weight:700;padding:7px 12px;text-align:center}
+.rib a{text-decoration:underline;text-underline-offset:3px}
+.hd{position:sticky;top:0;z-index:30;background:#faf6f2ee;backdrop-filter:blur(12px);border-bottom:1px solid #efe3d9}
+.hd .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;flex-wrap:wrap;padding:6px 0}
+.bn{font-weight:900;font-size:20px;letter-spacing:-.02em;color:#7a2f22}
+.bn small{display:block;font-size:11px;font-weight:700;color:#7b6a60;letter-spacing:.1em}
+.nv{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;width:100%;padding:2px 0 6px}
 .nv::-webkit-scrollbar{display:none}
-.nv a{font-size:14px;font-weight:700;padding:7px 11px;border-radius:100px;white-space:nowrap;color:var(--dim)}
-.nv a[aria-current]{background:var(--ac);color:var(--bg)}
-.kick{font-size:12.5px;font-weight:800;color:var(--ac);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
-.sub{font-size:17.5px;line-height:1.72;color:var(--dim);margin-top:15px;max-width:50ch}
-section{padding:clamp(30px,6vw,54px) 0}
-.sec-ln{border-top:1px solid var(--ln)}
-.rows .r{display:grid;grid-template-columns:1fr auto;gap:3px 14px;padding:14px 0;border-bottom:1px solid var(--ln);align-items:baseline}
-.rows .r span{grid-column:1/-1;font-size:15.5px;color:var(--dim);line-height:1.6}
-.rows .r i{font-style:normal;font-weight:800;color:var(--ac);font-size:16px;white-space:nowrap}
-.two{display:grid;gap:24px}
-@media(min-width:720px){.two{grid-template-columns:1fr 1fr}}
-.hrs div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--ln2);font-size:16px}
-.hl{display:grid;gap:12px}
-@media(min-width:700px){.hl.c3{grid-template-columns:repeat(3,1fr)}.hl.c2{grid-template-columns:repeat(2,1fr)}}
-.hl > div{padding:16px 18px}
-.hl b{display:block;font-size:16.5px}
-.hl span{display:block;font-size:15px;color:var(--dim);margin-top:5px;line-height:1.6}
-.ft{border-top:1px solid var(--ln);padding:26px 0 34px;font-size:14.5px;color:var(--dim);line-height:1.85}
-.ft b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:6px}
-.ftm .cols{display:grid;gap:18px}
-@media(min-width:720px){.ftm .cols{grid-template-columns:1.4fr 1fr 1fr}}
-.ftc{background:var(--ink);color:var(--bg);padding:34px 0 38px}
-.ftc h2{color:var(--bg)}
-.ftc p{color:var(--bg);opacity:.85}
-.ftc .btn{background:var(--ac);color:var(--ink);margin-top:18px}
-.fts{background:var(--soft);padding:16px 0;font-size:13.5px;text-align:center;color:var(--dim)}
+.nv a{font-size:14px;font-weight:700;padding:7px 12px;border-radius:6px;white-space:nowrap;color:#7b6a60}
+.nv a[aria-current]{background:#7a2f22;color:#ffffff}
+@media(min-width:760px){.nv{width:auto;padding:0}.hd .in{flex-wrap:nowrap}}
+.hd.center .in{flex-direction:column;gap:8px;padding:10px 0}
+.hd.center .nv{justify-content:center}
+.hd.stripe{background:#ffffff}
+.hd.stripe .bn{background:#7a2f22;color:#ffffff;padding:6px 12px;border-radius:6px;font-size:17px}
+.hd.stripe .bn small{color:#ffffff;opacity:.75}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;background:#7a2f22;color:#ffffff;font-weight:900;font-size:16px;border:1.5px solid #7a2f22;border-radius:6px;cursor:pointer}
+.btn.o{background:transparent;color:#2a1f1a;border-color:#e0cdbd}
+.btn.s{background:#a86b2e;border-color:#a86b2e;color:#ffffff}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+section{padding:clamp(26px,5.6vw,48px) 0;border-top:1px solid #efe3d9}
+.hero{padding:clamp(22px,5.4vw,44px) 0 clamp(24px,5vw,44px);border-top:0}
+.kick{font-size:12.5px;font-weight:900;letter-spacing:.16em;color:#a86b2e;text-transform:uppercase;margin-bottom:12px}
+.sub{font-size:17.5px;line-height:1.85;color:#7b6a60;margin-top:16px}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+.sec-h em{font-style:normal;font-size:13px;font-weight:900;color:#a86b2e;letter-spacing:.1em}
+.sec-h h2{flex:1}
+.sec-h span{font-size:13.5px;color:#7b6a60;font-weight:700;white-space:nowrap}
+.card{background:#ffffff;border:1px solid #efe3d9;border-radius:6px;padding:18px}
+.muted{color:#7b6a60;font-size:15.5px;line-height:1.8}
+.two{display:grid;gap:20px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.hrs div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed #efe3d9;font-size:15.5px}
+.hrs div:last-child{border-bottom:0}
+form{display:grid;gap:12px}
+label{display:block;font-size:13.5px;font-weight:800;color:#7b6a60;margin-bottom:5px}
+input,select,textarea{width:100%;padding:13px 14px;background:#faf6f2;border:1px solid #e0cdbd;border-radius:6px;color:#2a1f1a;font-family:inherit;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#7a2f22}
+.note{font-size:13px;color:#7b6a60;line-height:1.7;opacity:.85}
+.band{background:#7a2f22;color:#ffffff;border-radius:6px;padding:22px 18px;margin-top:22px}
+.band p{color:#ffffff;opacity:.9}
+.band .btn{background:#faf6f2;color:#2a1f1a;border-color:#faf6f2;margin-top:14px}
+footer{border-top:1px solid #efe3d9;padding:26px 0 34px;font-size:14px;color:#7b6a60}
+footer b{color:#2a1f1a}
+.fl{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.fl a{font-weight:700;border-bottom:1px solid #e0cdbd}
+.wa{position:fixed;inset-inline-start:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:40;box-shadow:0 8px 24px #0009}
+.wa svg{width:28px;height:28px;fill:#fff}
+/* shared building blocks */
+.grid2{display:grid;gap:12px}
+@media(min-width:700px){.grid2{grid-template-columns:repeat(2,1fr)}}
+.grid3{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.rows .r{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:14px 0;border-bottom:1px dashed #efe3d9;align-items:baseline}
+.rows .r b{font-size:16.5px;font-weight:800}
+.rows .r span{grid-column:1/-1;font-size:14.5px;color:#7b6a60;line-height:1.7}
+.rows .r i{font-style:normal;font-weight:900;color:#a86b2e;white-space:nowrap;font-size:16px}
+.pill{display:inline-block;font-size:11.5px;font-weight:900;background:#a86b2e;color:#ffffff;border-radius:2px;padding:2px 8px;margin-inline-start:6px;vertical-align:middle}
+.tag{display:inline-block;font-size:12px;font-weight:800;color:#7b6a60;border:1px solid #e0cdbd;border-radius:20px;padding:4px 11px;margin:0 6px 6px 0}
 
-.sig{margin:26px 0;padding:18px 18px 14px;border:1px solid var(--ln);border-radius:14px;background:var(--card)}
-.sig b{display:block;font-size:17px;margin-bottom:10px}
-.sig p{font-size:15.5px;color:var(--dim);margin-top:10px;max-width:52ch}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
-.chips span{border:1px solid var(--ln2);border-radius:100px;padding:7px 14px;font-size:15px;font-weight:700}
-.tt{width:100%;border-collapse:collapse;font-size:15.5px}
-.tt th,.tt td{text-align:start;padding:9px 6px;border-bottom:1px solid var(--ln)}
-.tt th{font-size:13.5px;color:var(--dim);font-weight:700}
-.tk{overflow:hidden;background:var(--ink);color:var(--bg);font-size:14px;padding:9px 0}
-.tkin{white-space:nowrap;animation:tkm 22s linear infinite}
-@keyframes tkm{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.gg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.gg > div{border-radius:10px;min-height:86px;display:flex;align-items:flex-end;padding:10px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--ac),var(--ink))}
-.gg .g1{grid-column:span 2;min-height:110px}
-.gg .g5{grid-column:span 2}
-.ba{position:relative;height:170px;border-radius:12px;overflow:hidden;margin-bottom:8px}
-.ba-after,.ba-before{position:absolute;inset:0}
-.ba-after{background:linear-gradient(120deg,#cfd6dd,#8d99a6)}
-.ba-before{width:55%;background:linear-gradient(120deg,var(--ac),var(--ink));border-inline-end:3px solid #fff}
-.ba input{position:absolute;inset-inline:0;bottom:8px;width:100%}
-.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
-.tb{border:1px solid var(--ln2);background:transparent;color:var(--dim);font-family:inherit;font-size:14.5px;font-weight:700;padding:7px 14px;border-radius:100px;cursor:pointer}
-.tb.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
-.ebar{position:fixed;inset-inline:0;bottom:0;z-index:40;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;font-size:15px}
-.ebar a{background:var(--ac);color:var(--ink);font-weight:800;padding:10px 16px;border-radius:8px}
-body:has(.ebar){padding-bottom:64px}
-</style></head><body class="">
-<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام تجريبية</div><header class="hd"><div class="w"><div class="in"><a class="bn" href="index.html">دار العقارية<span>عقارات · القاهرة الجديدة</span></a><a class="btn" style="padding:10px 15px;font-size:15px" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9">واتساب</a></div><nav class="nv"><a href="index.html" aria-current="page">الرئيسية</a><a href="services.html">الخدمات</a><a href="about.html">عن المحل</a><a href="contact.html">تواصل</a></nav></div></header><main><section class="hero"><div class="w"><div class="two"><div><div class="kick">عقارات · القاهرة الجديدة</div><h1>دار العقارية</h1><p class="sub">دار العقارية في القاهرة الجديدة. بنشتغل في عقارات، وكل حاجة بنقول سعرها قبل ما نبدأ. لو محتاج حاجة مش في القائمة، اسأل على واتساب.</p><div class="acts"><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9">اطلب معاينة</a><a class="btn o" href="services.html">الخدمات</a></div></div><div class="card" style="min-height:210px;margin-top:0;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:24px"><b style="font-size:clamp(22px,6vw,30px);letter-spacing:-.03em;line-height:1.15">١١ الصبح - ٧ بالليل</b><span style="font-size:13.5px;color:var(--dim);font-weight:700">مواعيد العمل</span><span style="margin-top:12px;font-size:15px;line-height:1.6">مول كايرو بلازا، القاهرة الجديدة</span></div></div></div></section><section class="sec-ln"><div class="w"><h2>من شغلنا</h2><div class="gg" style="margin-top:14px"><div class="g1">وحدات للبيع</div><div class="g2">وحدات للإيجار</div><div class="g3">معاينة</div><div class="g4">تفاصيل</div><div class="g5">القاهرة الجديدة</div></div></div></section><div class="sig"><b>وحدات متاحة</b><div class="hl c3"><div class="card"><b>١٢٠ متر</b><span>٣ أوض · ٢ حمام · الدور الثالث</span><i style="color:var(--ac);font-style:normal;font-weight:800">٢.٦ مليون</i></div><div class="card"><b>١٥٠ متر</b><span>٣ أوض · ٢ حمام · فيو مفتوح</span><i style="color:var(--ac);font-style:normal;font-weight:800">٣.٢ مليون</i></div><div class="card"><b>٢٠٠ متر</b><span>٤ أوض · ٣ حمام · روف</span><i style="color:var(--ac);font-style:normal;font-weight:800">٤.١ مليون</i></div></div></div></main><footer class="ft ftm"><div class="w cols"><div><b>دار العقارية</b>مول كايرو بلازا، القاهرة الجديدة<br><a href="tel:+201208485732"><bdi dir="ltr">0120 848 5732</bdi></a></div><div><b>الصفحات</b><a href="index.html" aria-current="page">الرئيسية</a><br><a href="services.html">الخدمات</a><br><a href="about.html">عن المحل</a><br><a href="contact.html">تواصل</a></div><div><b>عن الصفحة</b>نموذج من شغل <a href="../index.html">عبدالله ناصر</a>. الأسماء والأرقام تجريبية.</div></div></footer>
+.stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.stats3 div{background:#fff;border:1px solid #efe3d9;border-radius:6px;padding:12px}
+.stats3 b{display:block;font-size:19px;color:#7a2f22}
+.stats3 span{display:block;font-size:12px;color:#7b6a60;font-weight:700;margin-top:3px}
+.fcbar{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin-top:18px;padding-bottom:4px}
+.fcbar::-webkit-scrollbar{display:none}
+.fc{flex:0 0 auto;font-size:13px;font-weight:800;padding:7px 12px;border:1px solid #e0cdbd;border-radius:20px;background:#fff;color:#7a2f22}
+.uns{display:grid;gap:10px}
+@media(min-width:760px){.uns{grid-template-columns:repeat(2,1fr)}}
+.un{background:#fff;border:1px solid #efe3d9;border-radius:6px;padding:14px}
+.uh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.uh b{font-size:16px;line-height:1.4}
+.k{font-size:11px;font-weight:900;border-radius:3px;padding:2px 7px;white-space:nowrap}
+.k.sale{background:#7a2f22;color:#fff}
+.k.rent{background:#a86b2e;color:#fff}
+.uspec{display:flex;gap:14px;margin-top:8px;font-size:13.5px;font-weight:800;color:#2a1f1a}
+.uextra{display:block;font-size:12.5px;color:#7b6a60;margin-top:4px}
+.utags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tg{font-size:11px;font-weight:700;color:#7b6a60;border:1px solid #efe3d9;border-radius:3px;padding:2px 7px}
+.uf{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;border-top:1px dashed #efe3d9;padding-top:10px}
+.uf strong{font-size:16.5px;font-weight:900;color:#7a2f22}
+.uf strong small{font-size:11px;color:#7b6a60;font-weight:700}
+.uf .btn{padding:8px 12px;font-size:13px}
+.steps{display:grid;gap:10px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(2,1fr)}}
+.st{display:grid;grid-template-columns:30px 1fr;gap:3px 10px;background:#fff;border:1px solid #efe3d9;border-radius:6px;padding:13px}
+.st i{grid-row:1/3;font-style:normal;width:30px;height:30px;border-radius:50%;background:#7a2f22;color:#fff;display:grid;place-items:center;font-weight:900;font-size:13px}
+.st b{font-size:15px}
+.st span{font-size:13.5px;color:#7b6a60;line-height:1.6}
+</style></head><body>
+<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام والأسعار تجريبية</div>
+<header class="hd stripe"><div class="w in">
+<a href="index.html" class="bn">دار العقارية<small>عقارات · المعادي والمنيل</small></a>
+<nav class="nv"><a href="index.html" aria-current="page">الرئيسية</a><a href="listings.html">الوحدات</a><a href="view.html">اطلب معاينة</a><a href="contact.html">تواصل</a></nav></div></header>
+<section class="hero"><div class="w">
+<div class="kick">عقارات في المعادي · من 2013</div><h1>وحدات بمساحات<br>وأرقام واضحة.</h1>
+<p class="sub">كل وحدة مكتوب عليها المساحة والغرف والدور وسنة البناء والسعر. بنشتغل في المعادي والمنيل ودجلة بس، عشان نعرف كل شارع.</p>
+<div class="acts"><a class="btn" href="listings.html">الوحدات</a><a class="btn o" href="view.html">اطلب معاينة</a></div><div class="stats3"><div><b>5</b><span>وحدات متاحة</span></div><div><b>3</b><span>مناطق بنشتغل فيها</span></div><div><b>2013</b><span>من أول يوم</span></div></div></div></section><section><div class="w"><div class="sec-h"><em>01</em><h2>وحدات مختارة</h2><span>3 من 5</span></div><div class="uns"><div class="un"><div class="uh"><b>شقة 3 غرف · المعادي</b><span class="k sale">للبيع</span></div><div class="uspec"><span>145 م²</span><span>3 غرف · 2 حمام</span></div><span class="uextra">الدور 4 · 2015 · تشطيب سوبر لوكس</span><div class="utags"><span class="tg">أسانسير</span><span class="tg">جراج</span><span class="tg">بلكونة</span></div><div class="uf"><strong>2,450,000<small> جنيه</small></strong><a class="btn o" href="view.html">اطلب معاينة</a></div></div><div class="un"><div class="uh"><b>شقة 2 غرفة · المنيل</b><span class="k rent">للإيجار</span></div><div class="uspec"><span>95 م²</span><span>2 غرفة · 1 حمام</span></div><span class="uextra">الدور 2 · 2010 · مفروشة</span><div class="utags"><span class="tg">مفروشة</span><span class="tg">قريبة من المترو</span></div><div class="uf"><strong>9,500 / شهر<small> جنيه</small></strong><a class="btn o" href="view.html">اطلب معاينة</a></div></div><div class="un"><div class="uh"><b>دوبلكس · زهراء المعادي</b><span class="k sale">للبيع</span></div><div class="uspec"><span>210 م²</span><span>4 غرف · 3 حمام</span></div><span class="uextra">الدور 1 و2 · 2018 · تشطيب لوكس</span><div class="utags"><span class="tg">حديقة</span><span class="tg">جراج</span><span class="tg">أسانسير</span></div><div class="uf"><strong>3,900,000<small> جنيه</small></strong><a class="btn o" href="view.html">اطلب معاينة</a></div></div></div><div class="acts"><a class="btn" href="listings.html">كل الوحدات</a></div></div></section><section><div class="w"><div class="sec-h"><em>02</em><h2>إزاي بنشتغل</h2></div><div class="steps">
+<div class="st"><i>1</i><b>بتقول عايز إيه</b><span>المنطقة والميزانية وعدد الغرف.</span></div>
+<div class="st"><i>2</i><b>بنبعت 3 وحدات</b><span>اللي فعلاً يناسبوا الطلب، مش قايمة طويلة.</span></div>
+<div class="st"><i>3</i><b>معاينة</b><span>بنمشي الوحدة معاك، وبنجيب أوراقها لو عجبتك.</span></div>
+<div class="st"><i>4</i><b>مراجعة الأوراق</b><span>شهر عقاري، تسلسل ملكية، ومخالفات قبل أي عربون.</span></div>
+</div></div></section>
+<footer><div class="w">
+<b>دار العقارية</b> · عقارات · المعادي والمنيل · شارع 9، المعادي، القاهرة · 0120 848 5732
+<div class="fl"><a href="index.html">الرئيسية</a><a href="listings.html">الوحدات</a><a href="view.html">اطلب معاينة</a><a href="contact.html">تواصل</a></div>
+<div>نموذج من شغل <a href="../index.html">عبدالله ناصر</a>. الأسماء والأرقام والمواعيد والأسعار تجريبية.</div>
+</div></footer>
+<a class="wa" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" aria-label="واتساب">
+<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.1-.3 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5s-.7-1.6-.9-2.2-.4-.5-.5-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4 5 5 0 0 0 3.1.6 2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.2-.2-.5-.4Z"/></svg></a>
+</body></html>
