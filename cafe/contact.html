@@ -1,77 +1,94 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>تواصل · قهوة ٧</title><meta name="description" content="قهوة ٧ · كافيه · الزمالك">
-<meta name="theme-color" content="#fbf7f1"><style>
+<meta name="theme-color" content="#fbf7f1"><style>:root{--bg:#fbf7f1;--ink:#241811;--dim:#6a5545;--ac:#9a6b3a;--soft:#f1e5d5;--ln:#6a554533;--ln2:#e8d8c4;--card:#f1e5d5}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:#fbf7f1;color:#241811;font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.72;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
-h1{font-size:clamp(32px,8.6vw,58px);line-height:1.04}
-h2{font-size:clamp(22px,5.4vw,30px)}
-h3{font-size:18.5px;line-height:1.35;font-weight:700}
+h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(36px,10vw,66px);line-height:1;letter-spacing:-.05em}
+h2{font-size:clamp(22px,5vw,30px);line-height:1.15;letter-spacing:-.05em}
+h3{font-size:19px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
 p{margin:0;max-width:58ch;text-wrap:pretty}
-.w{max-width:900px;margin:0 auto;padding:0 20px}
-.rib{background:#f1e5d5;font-size:12.5px;padding:7px 0;text-align:center;color:#241811}
-.rib a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.hd{position:sticky;top:0;z-index:20;background:#fbf7f1f2;backdrop-filter:blur(10px);border-bottom:1px solid #6a554533}
-.hd .in{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:62px}
-.bn{font-weight:800;font-size:17px;letter-spacing:-.02em}
-.bn span{display:block;font-size:12px;font-weight:600;color:#6a5545;letter-spacing:0}
-.nv{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 0 8px;scrollbar-width:none}
-.nv::-webkit-scrollbar{display:none}
-.nv a{font-size:14px;font-weight:700;padding:7px 12px;border-radius:100px;white-space:nowrap;color:#6a5545;border:1px solid #6a554533}
-.nv a[aria-current]{background:#9a6b3a;color:#fbf7f1;border-color:#9a6b3a}
-@media(min-width:700px){.hd .in{min-height:70px}.nv{padding:0}}
-main{padding:0 0 8px}
-.kick{font-size:13px;font-weight:800;color:#9a6b3a;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
-.sub{font-size:18px;line-height:1.72;color:#6a5545;margin-top:16px;max-width:50ch}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:16px;background:#9a6b3a;color:#fbf7f1;font-weight:800;font-size:16.5px}
+.w{max-width:940px;margin:0 auto;padding:0 20px}
+.card{border-radius:14px;border:1px solid var(--ln);background:var(--card);margin-top:-28px;position:relative;z-index:2}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:100px;background:var(--ac);color:var(--bg);font-weight:800;font-size:16.5px}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ln2)}
 .btn svg{width:18px;height:18px;fill:currentColor}
-.btn.o{background:transparent;color:#241811;border:1.5px solid #24181133}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-section{padding:clamp(30px,6vw,52px) 0;border-top:1px solid #6a554522}
-section:first-child{border-top:0}
-.hero{padding:clamp(26px,6vw,46px) 0 clamp(30px,6vw,50px)}
-.hero .grid{display:grid;gap:22px}
-@media(min-width:700px){.hero .grid{grid-template-columns:1.15fr .85fr;align-items:center}}
-.pan{background:#f1e5d5;border-radius:16px;padding:26px 22px;display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:180px}
-.pan b{font-size:clamp(30px,8vw,44px);letter-spacing:-.04em;line-height:1}
-.pan span{font-size:14.5px;color:#6a5545;font-weight:600}
-.hero2{text-align:center}
-.hero2 h1,.hero2 .sub{margin-inline:auto}
-.hero3{border-bottom:2px solid #241811;padding-bottom:22px}
-.hl{display:grid;gap:12px;margin-top:6px}
-@media(min-width:680px){.hl{grid-template-columns:repeat(3,1fr)}}
-.hl div{border:1px solid #6a554533;border-radius:16px;padding:16px 18px;background:#f1e5d555}
+.rib{background:var(--soft);font-size:12.5px;padding:7px 0;text-align:center;color:var(--ink)}
+.rib a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln);backdrop-filter:blur(8px)}
+.hd .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.bn{font-weight:800;font-size:17.5px;letter-spacing:-.05em}
+.bn span{display:block;font-size:12px;font-weight:600;color:var(--dim);letter-spacing:0}
+.nv{display:flex;gap:4px;overflow-x:auto;padding:0 0 9px;scrollbar-width:none}
+.nv::-webkit-scrollbar{display:none}
+.nv a{font-size:14px;font-weight:700;padding:7px 11px;border-radius:100px;white-space:nowrap;color:var(--dim)}
+.nv a[aria-current]{background:var(--ac);color:var(--bg)}
+.kick{font-size:12.5px;font-weight:800;color:var(--ac);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.sub{font-size:17.5px;line-height:1.72;color:var(--dim);margin-top:15px;max-width:50ch}
+section{padding:clamp(30px,6vw,54px) 0}
+.sec-ln{border-top:1px solid var(--ln)}
+.rows .r{display:grid;grid-template-columns:1fr auto;gap:3px 14px;padding:14px 0;border-bottom:1px solid var(--ln);align-items:baseline}
+.rows .r span{grid-column:1/-1;font-size:15.5px;color:var(--dim);line-height:1.6}
+.rows .r i{font-style:normal;font-weight:800;color:var(--ac);font-size:16px;white-space:nowrap}
+.two{display:grid;gap:24px}
+@media(min-width:720px){.two{grid-template-columns:1fr 1fr}}
+.hrs div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--ln2);font-size:16px}
+.hl{display:grid;gap:12px}
+@media(min-width:700px){.hl.c3{grid-template-columns:repeat(3,1fr)}.hl.c2{grid-template-columns:repeat(2,1fr)}}
+.hl > div{padding:16px 18px}
 .hl b{display:block;font-size:16.5px}
-.hl span{display:block;font-size:15px;color:#6a5545;margin-top:5px;line-height:1.6}
-.rows{margin-top:6px}
-.rows .r{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:15px 0;border-bottom:1px solid #6a554526;align-items:baseline}
-.rows .r b{font-size:17.5px}
-.rows .r span{grid-column:1/-1;font-size:15.5px;color:#6a5545;line-height:1.6}
-.rows .r i{font-style:normal;font-weight:800;color:#9a6b3a;font-size:16px;white-space:nowrap}
-.two{display:grid;gap:26px}
-@media(min-width:700px){.two{grid-template-columns:1fr 1fr}}
-.hrs div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed #6a554540;font-size:16px}
-.faq details{border-bottom:1px solid #6a554526;padding:14px 0}
-.faq summary{font-weight:700;cursor:pointer;font-size:16.5px}
-.faq p{margin-top:8px;font-size:16px;color:#6a5545}
-.band{background:#9a6b3a;color:#fbf7f1;border-radius:16px;padding:26px 22px;margin:26px 0}
-.band h2{color:#fbf7f1}
-.band p{color:#fbf7f1;opacity:.9;margin-top:10px}
-.band .btn{background:#fbf7f1;color:#241811;margin-top:16px}
-.ft{border-top:1px solid #6a554533;padding:26px 0 34px;font-size:14.5px;color:#6a5545;line-height:1.85}
-.ft .cols{display:grid;gap:18px}
-@media(min-width:700px){.ft .cols{grid-template-columns:1.3fr 1fr 1fr}}
-.ft b{display:block;color:#241811;font-size:15.5px;margin-bottom:6px}
-.ft a{font-weight:600}
-</style></head><body>
-<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام تجريبية</div>
-<header class="hd"><div class="w"><div class="in"><a class="bn" href="index.html">قهوة ٧<span>كافيه · الزمالك</span></a><a class="btn" style="padding:10px 16px;font-size:15px" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20%D9%82%D9%87%D9%88%D8%A9%20%D9%A7%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1">واتساب</a></div><nav class="nv"><a href="index.html">الرئيسية</a><a href="menu.html">المنيو</a><a href="about.html">عن المحل</a><a href="contact.html" aria-current="page">تواصل</a></nav></div></header>
-<main><section><div class="w"><div class="kick">تواصل</div><h1>كلّمنا</h1><p class="sub">أسرع طريقة واتساب. لو مش لاقي رد، اتصل على الرقم.</p><div class="acts"><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%82%D9%87%D9%88%D8%A9%20%D9%A7">واتساب</a><a class="btn o" href="tel:+201208485732"><bdi dir="ltr">0120 848 5732</bdi></a></div></div></section>
-<section><div class="w"><div class="two"><div><h2>المواعيد</h2><div class="hrs"><div><b>كل يوم</b><span>٨ الصبح - ١ بالليل</span></div></div></div><div><h2>العنوان</h2><p class="sub">شارع البرازيل، الزمالك</p><p class="sub" style="margin-top:10px">الصفحة دي نموذج تجريبي، فالأرقام والعنوان تجريبية.</p></div></div></div></section></main>
-<footer class="ft"><div class="w cols"><div><b>قهوة ٧</b>شارع البرازيل، الزمالك<br><a href="tel:+201208485732"><bdi dir="ltr">0120 848 5732</bdi></a></div>
-<div><b>الصفحات</b><a href="index.html">الرئيسية</a><br><a href="menu.html">المنيو</a><br><a href="about.html">عن المحل</a><br><a href="contact.html">تواصل</a></div>
-<div><b>عن الصفحة</b>نموذج من شغل <a href="../index.html">عبدالله ناصر</a>. الأسماء والأرقام والمواعيد تجريبية.</div></div></footer>
-</body></html>
+.hl span{display:block;font-size:15px;color:var(--dim);margin-top:5px;line-height:1.6}
+.ft{border-top:1px solid var(--ln);padding:26px 0 34px;font-size:14.5px;color:var(--dim);line-height:1.85}
+.ft b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:6px}
+.ftm .cols{display:grid;gap:18px}
+@media(min-width:720px){.ftm .cols{grid-template-columns:1.4fr 1fr 1fr}}
+.ftc{background:var(--ink);color:var(--bg);padding:34px 0 38px}
+.ftc h2{color:var(--bg)}
+.ftc p{color:var(--bg);opacity:.85}
+.ftc .btn{background:var(--ac);color:var(--ink);margin-top:18px}
+.fts{background:var(--soft);padding:16px 0;font-size:13.5px;text-align:center;color:var(--dim)}
+
+.hdt{position:relative;z-index:20;margin-bottom:-64px;padding:12px 0;background:color-mix(in srgb,var(--ink) 88%,transparent);backdrop-filter:blur(10px)}
+body:has(.hdt) main > section:first-child{padding-top:clamp(86px,15vw,116px)}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.strip > div{padding:14px 10px;text-align:center;border-inline-start:1px solid var(--ln)}
+.strip > div:first-child{border-inline-start:0}
+.strip b{display:block;font-size:16px;font-weight:800}
+.strip span{display:block;font-size:13.5px;color:var(--dim);margin-top:3px}
+.hdt .in{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hdt a{color:#fff}
+.hdt .nv2{display:flex;gap:14px;font-size:14.5px;font-weight:700;opacity:.92;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.hdt .nv2::-webkit-scrollbar{display:none}
+
+.sig{margin:26px 0;padding:18px 18px 14px;border:1px solid var(--ln);border-radius:14px;background:var(--card)}
+.sig b{display:block;font-size:17px;margin-bottom:10px}
+.sig p{font-size:15.5px;color:var(--dim);margin-top:10px;max-width:52ch}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.chips span{border:1px solid var(--ln2);border-radius:100px;padding:7px 14px;font-size:15px;font-weight:700}
+.tt{width:100%;border-collapse:collapse;font-size:15.5px}
+.tt th,.tt td{text-align:start;padding:9px 6px;border-bottom:1px solid var(--ln)}
+.tt th{font-size:13.5px;color:var(--dim);font-weight:700}
+.tk{overflow:hidden;background:var(--ink);color:var(--bg);font-size:14px;padding:9px 0}
+.tkin{white-space:nowrap;animation:tkm 22s linear infinite}
+@keyframes tkm{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.gg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.gg > div{border-radius:10px;min-height:86px;display:flex;align-items:flex-end;padding:10px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--ac),var(--ink))}
+.gg .g1{grid-column:span 2;min-height:110px}
+.gg .g5{grid-column:span 2}
+.ba{position:relative;height:170px;border-radius:12px;overflow:hidden;margin-bottom:8px}
+.ba-after,.ba-before{position:absolute;inset:0}
+.ba-after{background:linear-gradient(120deg,#cfd6dd,#8d99a6)}
+.ba-before{width:55%;background:linear-gradient(120deg,var(--ac),var(--ink));border-inline-end:3px solid #fff}
+.ba input{position:absolute;inset-inline:0;bottom:8px;width:100%}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tb{border:1px solid var(--ln2);background:transparent;color:var(--dim);font-family:inherit;font-size:14.5px;font-weight:700;padding:7px 14px;border-radius:100px;cursor:pointer}
+.tb.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+.ebar{position:fixed;inset-inline:0;bottom:0;z-index:40;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;font-size:15px}
+.ebar a{background:var(--ac);color:var(--ink);font-weight:800;padding:10px 16px;border-radius:8px}
+body:has(.ebar){padding-bottom:64px}
+</style></head><body class="">
+<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام تجريبية</div><header class="hdt"><div class="w in"><a class="bn" href="index.html" style="color:#fff">قهوة ٧<span style="color:rgba(255,255,255,.7)">كافيه</span></a><nav class="nv2"><a href="index.html">الرئيسية</a><a href="menu.html">المنيو</a><a href="about.html">عن المحل</a><a href="contact.html" aria-current="page">تواصل</a></nav></div></header><main><section><div class="w"><div class="kick">تواصل</div><h1>كلّمنا</h1><p class="sub">أسرع طريقة واتساب. لو مش لاقي رد، اتصل على الرقم.</p><div class="acts"><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%82%D9%87%D9%88%D8%A9%20%D9%A7">واتساب</a><a class="btn o" href="tel:+201208485732"><bdi dir="ltr">0120 848 5732</bdi></a></div></div></section><section class="sec-ln"><div class="w"><div class="two"><div><h2>المواعيد</h2><div class="hrs"><div><b>كل يوم</b><span>٨ الصبح - ١ بالليل</span></div></div></div><div><h2>العنوان</h2><p class="sub">شارع البرازيل، الزمالك</p><p class="sub" style="margin-top:10px">الصفحة دي نموذج تجريبي، فالأرقام والعنوان تجريبية.</p></div></div></div></section></main><footer class="fts">قهوة ٧ · شارع البرازيل، الزمالك · <a href="tel:+201208485732"><bdi dir="ltr">0120 848 5732</bdi></a> · نموذج من شغل <a href="../index.html" style="font-weight:700">عبدالله ناصر</a></footer>
