@@ -1,94 +1,220 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>نادي الحديد · جيم ولياقة</title><meta name="description" content="نادي الحديد · جيم ولياقة · المعادي">
-<meta name="theme-color" content="#0f1216"><style>:root{--bg:#0f1216;--ink:#f4f7f2;--dim:#a9b3a6;--ac:#c8f04a;--soft:#1b2129;--ln:#a9b3a633;--ln2:#232b34;--card:#1b2129}
+<title>نادي الحديد · جيم ولياقة في المعادي</title><meta name="description" content="جيم في المعادي: قاعة حديد، كارديو، ٥ كلاسات يوميًا، اشتراكات شهرية وربع سنوية، وحصة تجريبية مجانية.">
+<meta name="theme-color" content="#0e0f0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.8;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#0e0f0c;color:#f2f4ec;font-family:"Cairo",-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
-h1{font-size:clamp(28px,7vw,46px);line-height:1.2;letter-spacing:0em}
-h2{font-size:clamp(20px,4.4vw,26px);line-height:1.15;letter-spacing:0em}
-h3{font-size:17.5px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
-p{margin:0;max-width:58ch;text-wrap:pretty}
-.w{max-width:940px;margin:0 auto;padding:0 20px}
-.card{border-radius:0;border:1px solid var(--ln);background:var(--card)}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:2px;background:var(--ac);color:var(--bg);font-weight:800;font-size:16.5px}
-.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ln2)}
-.btn svg{width:18px;height:18px;fill:currentColor}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.rib{background:var(--soft);font-size:12.5px;padding:7px 0;text-align:center;color:var(--ink)}
-.rib a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln);backdrop-filter:blur(8px)}
-.hd .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
-.bn{font-weight:800;font-size:17.5px;letter-spacing:0em}
-.bn span{display:block;font-size:12px;font-weight:600;color:var(--dim);letter-spacing:0}
-.nv{display:flex;gap:4px;overflow-x:auto;padding:0 0 9px;scrollbar-width:none}
+img,svg{max-width:100%}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.03em;font-weight:900;text-wrap:balance}
+h1{font-size:clamp(34px,9vw,60px)}
+h2{font-size:clamp(23px,5.6vw,32px)}
+h3{font-size:18.5px;line-height:1.35}
+p{margin:0;max-width:60ch;text-wrap:pretty}
+.w{max-width:980px;margin:0 auto;padding:0 18px}
+.rib{background:#c9f24a;color:#0e0f0c;font-size:12.5px;font-weight:700;padding:7px 12px;text-align:center}
+.rib a{text-decoration:underline;text-underline-offset:3px}
+.hd{position:sticky;top:0;z-index:30;background:#0e0f0ce8;backdrop-filter:blur(12px);border-bottom:1px solid #c9f24a26}
+.hd .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding:6px 0}
+.bn{display:flex;align-items:center;gap:9px;font-weight:900;font-size:18px;letter-spacing:-.02em}
+.bn i{display:block;width:11px;height:11px;background:#c9f24a;border-radius:2px}
+.bn small{display:block;font-size:11.5px;font-weight:700;color:#9aa38f;letter-spacing:.06em}
+.nv{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;width:100%;padding:2px 0 6px}
 .nv::-webkit-scrollbar{display:none}
-.nv a{font-size:14px;font-weight:700;padding:7px 11px;border-radius:100px;white-space:nowrap;color:var(--dim)}
-.nv a[aria-current]{background:var(--ac);color:var(--bg)}
-.kick{font-size:12.5px;font-weight:800;color:var(--ac);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
-.sub{font-size:17.5px;line-height:1.72;color:var(--dim);margin-top:15px;max-width:50ch}
-section{padding:clamp(30px,6vw,54px) 0}
-.sec-ln{border-top:1px solid var(--ln)}
-.rows .r{display:grid;grid-template-columns:1fr auto;gap:3px 14px;padding:14px 0;border-bottom:1px solid var(--ln);align-items:baseline}
-.rows .r span{grid-column:1/-1;font-size:15.5px;color:var(--dim);line-height:1.6}
-.rows .r i{font-style:normal;font-weight:800;color:var(--ac);font-size:16px;white-space:nowrap}
+.nv a{font-size:14px;font-weight:700;padding:7px 13px;border:1px solid #c9f24a2e;border-radius:4px;white-space:nowrap;color:#c7cfbb}
+.nv a[aria-current]{background:#c9f24a;color:#0e0f0c;border-color:#c9f24a}
+@media(min-width:760px){.nv{width:auto;padding:0}.hd .in{flex-wrap:nowrap}}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 20px;background:#c9f24a;color:#0e0f0c;font-weight:900;font-size:16px;border:1.5px solid #c9f24a;border-radius:4px;cursor:pointer}
+.btn.o{background:transparent;color:#f2f4ec;border-color:#f2f4ec33}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+section{padding:clamp(28px,6vw,52px) 0;border-top:1px solid #f2f4ec14}
+.hero{padding:clamp(22px,5vw,44px) 0 clamp(24px,5vw,44px)}
+.hero .g{display:grid;gap:22px}
+@media(min-width:820px){.hero .g{grid-template-columns:1.2fr .8fr;align-items:end}}
+.kick{display:flex;align-items:center;gap:9px;font-size:12.5px;font-weight:900;letter-spacing:.14em;color:#c9f24a;text-transform:uppercase;margin-bottom:14px}
+.kick::before{content:"";width:26px;height:2px;background:#c9f24a;display:block}
+.sub{font-size:17.5px;line-height:1.8;color:#a9b29c;margin-top:16px}
+.stat{background:#171a14;border:1px solid #c9f24a26;border-radius:4px;padding:18px}
+.stat b{display:block;font-size:clamp(28px,7vw,38px);line-height:1;letter-spacing:-.04em;color:#c9f24a}
+.stat span{display:block;font-size:13.5px;color:#9aa38f;margin-top:7px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+@media(min-width:520px){.stats{grid-template-columns:repeat(4,1fr)}}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:18px}
+.sec-h em{font-style:normal;font-size:13px;font-weight:900;color:#c9f24a;letter-spacing:.1em}
+.sec-h h2{flex:1}
+.sec-h span{font-size:14px;color:#9aa38f;font-weight:700;white-space:nowrap}
+/* trainers */
+.tr{display:grid;gap:12px;margin-top:4px}
+@media(min-width:700px){.tr{grid-template-columns:repeat(2,1fr)}}
+.tr .c{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:start;background:#171a14;border:1px solid #f2f4ec14;border-radius:4px;padding:16px}
+.tr .av{width:56px;height:56px;border-radius:4px;background:#c9f24a;color:#0e0f0c;display:grid;place-items:center;font-weight:900;font-size:19px}
+.tr b{display:block;font-size:17.5px}
+.tr small{display:block;font-size:13.5px;color:#c9f24a;font-weight:800;margin-top:2px}
+.tr p{font-size:15px;color:#a9b29c;margin-top:7px;line-height:1.65}
+.tr .yrs{font-size:12.5px;color:#9aa38f;font-weight:700;margin-top:8px;display:block}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:700px){.gal{grid-template-columns:repeat(3,1fr)}}
+.gal figure{margin:0;background:#171a14;border:1px solid #f2f4ec14;border-radius:4px;overflow:hidden}
+.gal .ph{aspect-ratio:4/3;display:grid;place-items:center;background:radial-gradient(120% 90% at 50% 0%,#22271c,#12140f)}
+.gal .ph svg{width:56%;height:56%}
+.gal figcaption{padding:10px 12px 12px;font-size:13.5px;font-weight:700;color:#c7cfbb;border-top:1px solid #f2f4ec12}
+.gal figcaption small{display:block;font-weight:600;color:#8d9683;font-size:12px;margin-top:2px}
+/* timetable */
+.ttwrap{overflow-x:auto;border:1px solid #f2f4ec14;border-radius:4px;background:#12140f;-webkit-overflow-scrolling:touch}
+.tt{display:grid;grid-template-columns:66px repeat(7,minmax(104px,1fr));min-width:830px}
+.tt>div{border-bottom:1px solid #f2f4ec10;border-left:1px solid #f2f4ec10;padding:9px 8px;font-size:13.5px}
+.tt .hd-cell{background:#1b1f16;font-weight:900;font-size:14px;text-align:center;color:#c9f24a;position:sticky;top:0;z-index:2}
+.tt .tm{background:#1b1f16;font-weight:900;font-size:12.5px;color:#c7cfbb;position:sticky;right:0;z-index:1;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.35}
+.tt .cell b{display:block;font-size:13.5px;font-weight:800;line-height:1.3}
+.tt .cell small{display:block;font-size:11.5px;color:#8d9683;margin-top:3px}
+.tt .cell{min-height:62px}
+.tt .free{color:#5d6555;font-size:12px;display:grid;place-items:center}
+.c1{background:#c9f24a1f}.c2{background:#7bd4c21a}.c3{background:#f2a24a1a}.c4{background:#9a8bf01a}.c5{background:#f26a8d1a}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.legend span{font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:3px;border:1px solid #f2f4ec14;color:#c7cfbb}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-inline-end:6px}
+.swipe{font-size:13px;color:#9aa38f;margin-top:10px;font-weight:700}
+/* comparison */
+.cmpwrap{overflow-x:auto;border:1px solid #f2f4ec14;border-radius:4px}
+.cmp{display:grid;grid-template-columns:1.35fr repeat(3,minmax(120px,1fr));min-width:640px}
+.cmp>div{padding:12px 12px;border-bottom:1px solid #f2f4ec10;border-left:1px solid #f2f4ec10;font-size:14px}
+.cmp .th{background:#1b1f16;font-weight:900;font-size:14px;text-align:center;color:#c7cfbb;position:sticky;top:0;z-index:2}
+.cmp .th.pick{background:#c9f24a;color:#0e0f0c}
+.cmp .th small{display:block;font-size:11.5px;font-weight:700;opacity:.8}
+.cmp .feat{font-weight:700;color:#e6ebdd;background:#12140f;position:sticky;right:0}
+.cmp .val{text-align:center;color:#c7cfbb}
+.cmp .val b{color:#f2f4ec}
+.cmp .yes{color:#c9f24a;font-weight:900}
+.cmp .no{color:#5d6555}
+.price{display:block;font-size:22px;font-weight:900;letter-spacing:-.03em;line-height:1.1}
+.price small{display:block;font-size:11.5px;font-weight:700;color:#8d9683;margin-top:2px}
+.cmp .th.pick .price small{color:#3d471f}
+.tiercard{background:#171a14;border:1px solid #f2f4ec14;border-radius:4px;padding:18px}
+.tiercard.hot{border-color:#c9f24a;background:#c9f24a0f}
+/* hours + location */
+.hrs div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed #f2f4ec1f;font-size:15.5px}
+.hrs div b{font-weight:800}
+.hrs .now{color:#c9f24a}
 .two{display:grid;gap:24px}
-@media(min-width:720px){.two{grid-template-columns:1fr 1fr}}
-.hrs div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--ln2);font-size:16px}
-.hl{display:grid;gap:12px}
-@media(min-width:700px){.hl.c3{grid-template-columns:repeat(3,1fr)}.hl.c2{grid-template-columns:repeat(2,1fr)}}
-.hl > div{padding:16px 18px}
-.hl b{display:block;font-size:16.5px}
-.hl span{display:block;font-size:15px;color:var(--dim);margin-top:5px;line-height:1.6}
-.ft{border-top:1px solid var(--ln);padding:26px 0 34px;font-size:14.5px;color:var(--dim);line-height:1.85}
-.ft b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:6px}
-.ftm .cols{display:grid;gap:18px}
-@media(min-width:720px){.ftm .cols{grid-template-columns:1.4fr 1fr 1fr}}
-.ftc{background:var(--ink);color:var(--bg);padding:34px 0 38px}
-.ftc h2{color:var(--bg)}
-.ftc p{color:var(--bg);opacity:.85}
-.ftc .btn{background:var(--ac);color:var(--ink);margin-top:18px}
-.fts{background:var(--soft);padding:16px 0;font-size:13.5px;text-align:center;color:var(--dim)}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.card{background:#171a14;border:1px solid #f2f4ec14;border-radius:4px;padding:18px}
+.card h3{margin-bottom:10px}
+.muted{color:#a9b29c;font-size:15.5px;line-height:1.75}
+/* form */
+form{display:grid;gap:12px;margin-top:6px}
+label{display:block;font-size:13.5px;font-weight:800;color:#c7cfbb;margin-bottom:5px}
+input,select,textarea{width:100%;padding:13px 14px;background:#0e0f0c;border:1px solid #f2f4ec26;border-radius:4px;color:#f2f4ec;font-family:inherit;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#c9f24a}
+textarea{min-height:96px;resize:vertical}
+.note{font-size:13px;color:#8d9683;line-height:1.6}
+.band{background:#c9f24a;color:#0e0f0c;border-radius:4px;padding:22px 18px;margin-top:22px}
+.band h3{color:#0e0f0c}
+.band .btn{background:#0e0f0c;color:#c9f24a;border-color:#0e0f0c;margin-top:14px}
+footer{border-top:1px solid #f2f4ec14;padding:26px 0 34px;font-size:14px;color:#8d9683}
+footer b{color:#c7cfbb}
+.fl{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.fl a{font-weight:700;color:#c7cfbb;border-bottom:1px solid #f2f4ec26}
+.wa{position:fixed;inset-inline-start:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:40;box-shadow:0 8px 24px #0009}
+.wa svg{width:28px;height:28px;fill:#fff}
+</style></head><body>
+<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام والأسعار تجريبية</div><header class="hd"><div class="w in">
+<a href="index.html" class="bn"><i></i><span>نادي الحديد<small>المعادي · القاهرة</small></span></a>
+<nav class="nv"><a href="index.html" aria-current="page">الرئيسية</a><a href="timetable.html">جدول الحصص</a><a href="membership.html">الاشتراكات</a><a href="about.html">عن القاعة</a><a href="contact.html">تواصل</a></nav></div></header><section class="hero"><div class="w">
+<div class="kick">جيم في المعادي · من ٢٠١٤</div>
+<h1>قاعة حديد حقيقية،<br>وجداول واضحة.</h1>
+<p class="sub">٦ منصات رفع، ٨ مشايات، و٥ كلاسات جماعية في اليوم. من غير عقود طويلة: تدفع شهر أو ٣ شهور، وتقدر توقف في أي وقت.</p>
+<div class="acts"><a class="btn" href="membership.html">شوف الاشتراكات</a><a class="btn o" href="timetable.html">جدول الحصص</a></div>
+<div class="stats">
+<div class="stat"><b>٥</b><span>كلاسات في اليوم</span></div>
+<div class="stat"><b>١١</b><span>سنة في المعادي</span></div>
+<div class="stat"><b>٤</b><span>مدربين متخصصين</span></div>
+<div class="stat"><b>٦ص</b><span>بنفتح الصبح</span></div>
+</div></div></section>
+<section><div class="w">
+<div class="sec-h"><em>01</em><h2>المدربين</h2><span>٤ مدربين</span></div>
+<div class="tr">
+<div class="c"><div class="av">مح</div><div><b>كابتن محمود سيد</b><small>حديد وقوة</small><p>١١ سنة في تدريب الرفع والقوة. بيمشي معاك على برنامج ٨ أسابيع بأوزان متدرجة، ومتابعة تغذية بسيطة من غير حرمان.</p><span class="yrs">١١ سنة تدريب</span></div></div><div class="c"><div class="av">ي ف</div><div><b>كابتن ياسمين فؤاد</b><small>يوغا وبيلاتس</small><p>٧ سنين في اليوغا والبيلاتس. حصص الصبح هادية للمبتدئين، ومسائية أقوى للمرونة والظهر.</p><span class="yrs">٧ سنين تدريب</span></div></div><div class="c"><div class="av">ع ش</div><div><b>كابتن عمر شريف</b><small>كروس فيت وHIIT</small><p>٩ سنين. بيدير حصص الكروس فيت والتحمل، ومتخصص في تجهيز المبتدئين لأول ٣ شهور.</p><span class="yrs">٩ سنين تدريب</span></div></div><div class="c"><div class="av">ه م</div><div><b>كابتن هالة منير</b><small>كارديو وسبينينج</small><p>٥ سنين في السبينينج والكارديو. حصص ٤٥ دقيقة على الدراجة بموسيقى، ومناسبة للمبتدئين.</p><span class="yrs">٥ سنين تدريب</span></div></div>
+</div>
+<p class="note" style="margin-top:14px">كل مدرب ليه مواعيد ثابتة في الجدول. تقدر تحجز معاه حصة فردية لو الاشتراك بيسمح.</p>
+</div></section>
 
-.hdt{position:relative;z-index:20;margin-bottom:-64px;padding:12px 0;background:rgba(0,0,0,.62);backdrop-filter:blur(10px)}
-body:has(.hdt) main > section:first-child{padding-top:clamp(86px,15vw,116px)}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
-.strip > div{padding:14px 10px;text-align:center;border-inline-start:1px solid var(--ln)}
-.strip > div:first-child{border-inline-start:0}
-.strip b{display:block;font-size:16px;font-weight:800}
-.strip span{display:block;font-size:13.5px;color:var(--dim);margin-top:3px}
-.hdt .in{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.hdt a{color:#fff}
-.hdt .nv2{display:flex;gap:14px;font-size:14.5px;font-weight:700;opacity:.92;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
-.hdt .nv2::-webkit-scrollbar{display:none}
+<section><div class="w">
+<div class="sec-h"><em>02</em><h2>القاعة من جوه</h2><span>٦ مساحات</span></div>
+<div class="gal">
+<figure><div class="ph"><svg viewBox="0 0 120 120" fill="none" stroke="#c9f24a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 60h84"/><rect x="10" y="44" width="12" height="32" rx="2"/><rect x="24" y="50" width="10" height="20" rx="2"/><rect x="86" y="50" width="10" height="20" rx="2"/><rect x="98" y="44" width="12" height="32" rx="2"/></svg></div><figcaption>قاعة الحديد الحر<small>٦ منصات رفع، بارات أولمبية، وأوزان من ٢.٥ لـ ٤٠ كجم</small></figcaption></figure><figure><div class="ph"><svg viewBox="0 0 120 120" fill="none" stroke="#c9f24a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 84h88"/><path d="M24 84V60l26-8 24 10 22-6v28"/><circle cx="46" cy="70" r="8"/><path d="M84 34h16"/></svg></div><figcaption>منطقة الكارديو<small>٨ مشايات و٤ دراجات ودراجتين تجديف، قدامها شبابيك على الشارع</small></figcaption></figure><figure><div class="ph"><svg viewBox="0 0 120 120" fill="none" stroke="#c9f24a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M44 46a16 16 0 1 1 32 0"/><path d="M40 46h40l6 20a26 26 0 0 1-52 0Z"/><path d="M60 34v-6"/></svg></div><figcaption>مساحة التمرين الوظيفي<small>كيتل بيلز، حبال، وصناديق قفز على أرضية مطاط ١٥٠ متر</small></figcaption></figure><figure><div class="ph"><svg viewBox="0 0 120 120" fill="none" stroke="#c9f24a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M60 14v10"/><rect x="40" y="24" width="40" height="72" rx="10"/><path d="M40 44h40"/><path d="M46 96h28"/></svg></div><figcaption>ركن البوكس<small>٦ أكياس، ملاكمة ظل، وحلبة صغيرة لتدريب الأزواج</small></figcaption></figure><figure><div class="ph"><svg viewBox="0 0 120 120" fill="none" stroke="#c9f24a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="52" r="18"/><circle cx="60" cy="52" r="6"/><path d="M42 70c0 18 36 18 36 0"/><path d="M60 34V18h-14"/></svg></div><figcaption>ركن الكاليسثينكس<small>عقلة وحلق وجدران تسلق، مفتوح طول اليوم من غير حجز</small></figcaption></figure><figure><div class="ph"><svg viewBox="0 0 120 120" fill="none" stroke="#c9f24a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="34" width="84" height="20" rx="4"/><rect x="18" y="62" width="84" height="20" rx="4"/><path d="M30 34v20M90 62v20"/></svg></div><figcaption>قاعة الكلاس<small>قاعة ١٢٠ متر بمرايا وإضاءة هادية، بتتغير فيها الحصص كل ساعة</small></figcaption></figure>
+</div>
+</div></section>
 
-.sig{margin:26px 0;padding:18px 18px 14px;border:1px solid var(--ln);border-radius:14px;background:var(--card)}
-.sig b{display:block;font-size:17px;margin-bottom:10px}
-.sig p{font-size:15.5px;color:var(--dim);margin-top:10px;max-width:52ch}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
-.chips span{border:1px solid var(--ln2);border-radius:100px;padding:7px 14px;font-size:15px;font-weight:700}
-.tt{width:100%;border-collapse:collapse;font-size:15.5px}
-.tt th,.tt td{text-align:start;padding:9px 6px;border-bottom:1px solid var(--ln)}
-.tt th{font-size:13.5px;color:var(--dim);font-weight:700}
-.tk{overflow:hidden;background:var(--ink);color:var(--bg);font-size:14px;padding:9px 0}
-.tkin{white-space:nowrap;animation:tkm 22s linear infinite}
-@keyframes tkm{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.gg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.gg > div{border-radius:10px;min-height:86px;display:flex;align-items:flex-end;padding:10px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--ac),var(--ink))}
-.gg .g1{grid-column:span 2;min-height:110px}
-.gg .g5{grid-column:span 2}
-.ba{position:relative;height:170px;border-radius:12px;overflow:hidden;margin-bottom:8px}
-.ba-after,.ba-before{position:absolute;inset:0}
-.ba-after{background:linear-gradient(120deg,#cfd6dd,#8d99a6)}
-.ba-before{width:55%;background:linear-gradient(120deg,var(--ac),var(--ink));border-inline-end:3px solid #fff}
-.ba input{position:absolute;inset-inline:0;bottom:8px;width:100%}
-.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
-.tb{border:1px solid var(--ln2);background:transparent;color:var(--dim);font-family:inherit;font-size:14.5px;font-weight:700;padding:7px 14px;border-radius:100px;cursor:pointer}
-.tb.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
-.ebar{position:fixed;inset-inline:0;bottom:0;z-index:40;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;font-size:15px}
-.ebar a{background:var(--ac);color:var(--ink);font-weight:800;padding:10px 16px;border-radius:8px}
-body:has(.ebar){padding-bottom:64px}
-</style></head><body class="">
-<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام تجريبية</div><header class="hdt"><div class="w in"><a class="bn" href="index.html" style="color:#fff">نادي الحديد<span style="color:rgba(255,255,255,.7)">جيم ولياقة</span></a><nav class="nv2"><a href="index.html" aria-current="page">الرئيسية</a><a href="plans.html">الباقات</a><a href="about.html">عن المحل</a><a href="contact.html">تواصل</a></nav></div></header><main><section class="hero"><div class="w"><div class="kick">جيم ولياقة · المعادي</div><h1>نادي الحديد</h1><p class="sub">نادي الحديد في المعادي. بنشتغل في جيم ولياقة، وكل حاجة بنقول سعرها قبل ما نبدأ. لو محتاج حاجة مش في القائمة، اسأل على واتساب.</p><div class="acts"><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B">احجز تمرينك التجريبي</a></div></div><div class="w" style="margin-top:26px"><div class="strip"><div><b>٦ الصبح - ١٢ بالليل</b><span>مواعيد العمل</span></div><div><b>المعادي</b><span>المكان</span></div><div><b>4</b><span>خدمة</span></div></div></div></section><section class="sec-ln"><div class="w"><div class="two"><div><h2>المواعيد</h2><div class="hrs"><div><b>السبت - الخميس</b><span>٦ الصبح - ١٢ بالليل</span></div><div><b>الجمعة</b><span>٢ العصر - ١٢ بالليل</span></div></div></div><div><h2>المكان</h2><p class="sub">٥ شارع ٧٧، المعادي، القاهرة</p></div></div></div></section><div class="sig"><b>جدول الحصص</b><table class="tt"><thead><tr><th>الوقت</th><th>السبت</th><th>الاثنين</th><th>الأربع</th></tr></thead><tbody><tr><td>٧ ص</td><td>حديد</td><td>كارديو</td><td>حديد</td></tr><tr><td>٩ ص</td><td>بوكس</td><td>حديد</td><td>كارديو</td></tr><tr><td>٦ م</td><td>كارديو</td><td>بوكس</td><td>حديد</td></tr></tbody></table></div></main><footer class="ftc"><div class="w"><h2>احجز تمرينك التجريبي</h2><p>ابعت رسالة على واتساب، والرد في نفس اليوم.</p><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B">واتساب</a><div style="margin-top:22px;font-size:14px;opacity:.8">نادي الحديد · ٥ شارع ٧٧، المعادي، القاهرة · <bdi dir="ltr">0120 848 5732</bdi></div><div style="margin-top:8px;font-size:13px;opacity:.7">نموذج من شغل <a href="../index.html" style="text-decoration:underline">عبدالله ناصر</a></div></div></footer>
+<section><div class="w">
+<div class="sec-h"><em>03</em><h2>احجز حصة تجريبية</h2><span>مجانًا</span></div>
+<div class="two">
+<div class="card">
+<h3>حصة واحدة، من غير التزام</h3>
+<p class="muted">تيجي في الميعاد اللي تختاره، تدخل الحصة، وتشوف القاعة والمدرب. مش لازم تدفع حاجة في اليوم ده، ومش لازم تحجز اشتراك.</p>
+<div class="hrs" style="margin-top:14px">
+<div><b>مدة الحصة</b><span>٤٥ دقيقة</span></div>
+<div><b>الميعاد</b><span>من الجدول الأسبوعي</span></div>
+<div><b>اللبس</b><span>حاجة رياضية وجزمة</span></div>
+</div>
+</div>
+<div class="card">
+<form id="trial">
+<div><label for="nm">الاسم</label><input id="nm" required placeholder="اسمك"></div>
+<div><label for="ph">الموبايل</label><input id="ph" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+<div><label for="cls">الحصة اللي عايز تجربها</label>
+<select id="cls"><option>حديد حر</option><option>كروس فيت</option><option>يوغا</option><option>بيلاتس</option><option>سبينينج</option><option>بوكس</option><option>كارديو</option></select></div>
+<div><label for="day">اليوم والميعاد</label>
+<select id="day"><option>السبت · ٧:٠٠ ص</option><option>السبت · ٩:٠٠ ص</option><option>السبت · ٥:٠٠ م</option><option>السبت · ٧:٠٠ م</option><option>الأحد · ٧:٠٠ ص</option><option>الأحد · ١١:٠٠ ص</option><option>الأحد · ٥:٠٠ م</option><option>الأحد · ٧:٠٠ م</option><option>الاثنين · ٩:٠٠ ص</option><option>الاثنين · ٥:٠٠ م</option><option>الاثنين · ٩:٠٠ م</option><option>الثلاثاء · ٧:٠٠ ص</option><option>الثلاثاء · ٥:٠٠ م</option><option>الثلاثاء · ٩:٠٠ م</option><option>الأربعاء · ٩:٠٠ ص</option><option>الأربعاء · ٥:٠٠ م</option><option>الأربعاء · ٩:٠٠ م</option><option>الخميس · ٧:٠٠ ص</option><option>الخميس · ٩:٠٠ م</option><option>الجمعة · ٥:٠٠ م</option><option>الجمعة · ٧:٠٠ م</option></select></div>
+<div><label for="lvl">مستواك</label>
+<select id="lvl"><option>مبتدئ خالص</option><option>برجع بعد انقطاع</option><option>بتدرب بقالي سنة</option><option>متقدم</option></select></div>
+<button class="btn" type="submit">ابعت الطلب على واتساب</button>
+<p class="note">الطلب بيتبعت على واتساب القاعة، وبنأكد الميعاد في نفس اليوم.</p>
+</form>
+</div>
+</div></div></section>
+
+<section><div class="w">
+<div class="sec-h"><em>04</em><h2>المواعيد والمكان</h2></div>
+<div class="two">
+<div class="card hrs">
+<div><b>السبت – الخميس</b><span>٦:٠٠ ص – ١٢:٠٠ م</span></div>
+<div><b>الجمعة</b><span>٢:٠٠ م – ١١:٠٠ م</span></div>
+<div><b>الكلاسات</b><span>آخر حصة ٩:٠٠ م</span></div>
+<div><b>العنوان</b><span>شارع ٩، المعادي، القاهرة</span></div>
+<div><b>الموبايل</b><span>0120 848 5732</span></div>
+</div>
+<div class="card">
+<h3>إزاي توصل</h3>
+<p class="muted">على بعد ٤ دقايق مشي من محطة مترو المعادي. فيه مكان للعربيات قدام القاعة بعد ٨ بالليل، وفي جراج في الشارع اللي ورا.</p>
+<div class="acts"><a class="btn o" href="https://maps.google.com/?q=Maadi+Cairo" target="_blank" rel="noopener">افتح الخريطة</a><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%A9">اسأل على واتساب</a></div>
+</div>
+</div>
+<div class="band"><h3>حصة تجريبية مجانية</h3><p style="color:#1b2410;max-width:52ch;margin-top:6px">اختار حصة من الجدول، ابعتلنا اسمك ورقمك، وهنأكدلك الميعاد. من غير أي دفع في اليوم الأول.</p>
+<a class="btn" href="timetable.html">شوف الجدول الأسبوعي</a></div>
+</div></section>
+<script>
+(function(){
+var f=document.getElementById('trial');
+f.addEventListener('submit',function(e){
+ e.preventDefault();
+ var t='حجز حصة تجريبية - نادي الحديد\n\nالاسم: '+document.getElementById('nm').value.trim()+
+  '\nالموبايل: '+document.getElementById('ph').value.trim()+
+  '\nالحصة: '+document.getElementById('cls').value+
+  '\nالميعاد: '+document.getElementById('day').value+
+  '\nالمستوى: '+document.getElementById('lvl').value+
+  '\n\n(حصة تجريبية مجانية من الموقع)';
+ window.open('https://wa.me/201208485732?text='+encodeURIComponent(t),'_blank');
+});
+})();
+</script><footer><div class="w">
+<b>نادي الحديد</b> · جيم ولياقة · المعادي، القاهرة
+<div class="fl"><a href="timetable.html">جدول الحصص</a><a href="membership.html">الاشتراكات</a><a href="about.html">عن القاعة</a><a href="contact.html">تواصل</a></div>
+<div>نموذج من شغل <a href="../index.html">عبدالله ناصر</a>. الأسماء والأرقام والمواعيد تجريبية.</div>
+</div></footer>
+<a class="wa" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D8%A7%D8%AA" aria-label="واتساب">
+<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.1-.3 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5s-.7-1.6-.9-2.2-.4-.5-.5-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4 5 5 0 0 0 3.1.6 2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.2-.2-.5-.4Z"/></svg></a></body></html>
