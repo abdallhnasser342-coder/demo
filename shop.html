@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أسواق البردي — بقالة وسوبر ماركت مع توصيل</title>
+<meta name="description" content="أسواق البردي: خضار وفاكهة طازة، لحوم ودواجن، بقالة ومنظفات. عروض الأسبوع وتوصيل مجاني للطلبات فوق ٢٥٠ جنيه.">
+<meta name="theme-color" content="#0f7a43">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f7a43'/%3E%3Cpath d='M9 11h14l-1.6 12H10.6L9 11z' fill='%23ffc233'/%3E%3C/svg%3E">
+<style>
+:root{--green:#0f7a43;--green2:#0a5c32;--lime:#eaf7ee;--ink:#10221a;--muted:#5a7166;--line:#dfeae2;--yellow:#ffc233;--red:#e04a3c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fbfdfb;color:var(--ink);font-family:"SF Arabic",-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic",Tahoma,system-ui,sans-serif;line-height:1.75;padding-bottom:84px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px}
+h1,h2,h3{margin:0;line-height:1.26;font-weight:800;letter-spacing:-.015em}
+h2{font-size:clamp(23px,6vw,31px)}
+p{margin:0}
+.kicker{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.05em;color:var(--green);margin-bottom:8px;background:var(--lime);padding:5px 12px;border-radius:999px}
+.sec{padding:44px 0 6px}
+.sec p.lead{color:var(--muted);margin-top:10px;font-size:16px;max-width:52ch}
+.top{position:sticky;top:0;z-index:40;background:rgba(251,253,251,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:14px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap}
+.mark{width:32px;height:32px;border-radius:10px;background:var(--green);display:grid;place-items:center;flex:0 0 auto}
+.mark svg{width:17px;height:17px;fill:var(--yellow)}
+.nav{display:flex;gap:18px;margin-inline-start:auto;font-size:14px;color:var(--muted)}
+.nav a{text-decoration:none}
+@media(max-width:640px){.nav{display:none}}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#d8f2df 0%,var(--lime) 45%,#fbfdfb 100%);padding:30px 0 6px;overflow:hidden}
+.hero h1{font-size:clamp(30px,8.6vw,52px);letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--green)}
+.hero p.sub{color:#37503f;margin-top:14px;font-size:17px;max-width:46ch}
+.hero .cols{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center}
+@media(max-width:820px){.hero .cols{grid-template-columns:1fr}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:14px;font-weight:800;font-size:16px;text-decoration:none;border:0;transition:transform .12s}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:#25d366;color:#052e15;box-shadow:0 10px 24px -12px rgba(37,211,102,.9)}
+.btn-green{background:var(--green);color:#fff;box-shadow:0 10px 24px -12px rgba(15,122,67,.9)}
+.btn-yellow{background:var(--yellow);color:#2b1f00;box-shadow:0 10px 24px -12px rgba(255,194,51,.9)}
+.btn-ghost{background:#fff;color:var(--green);border:1.5px solid #bfe0cc}
+.btn svg{width:19px;height:19px;flex:0 0 auto}
+.offercard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 24px 50px -36px rgba(15,122,67,.6)}
+.offercard .tag{display:inline-block;background:var(--red);color:#fff;font-size:12.5px;font-weight:800;padding:4px 11px;border-radius:999px}
+.offercard h3{font-size:20px;margin:12px 0 6px}
+.offercard p{color:var(--muted);font-size:14px}
+.offercard .price{margin-top:14px;display:flex;align-items:baseline;gap:10px}
+.offercard .price b{font-size:30px;color:var(--green);font-variant-numeric:tabular-nums}
+.offercard .price s{color:#9aada2;font-size:16px}
+.strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.strip div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px}
+.strip svg{width:18px;height:18px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+@media(max-width:820px){.cats{grid-template-columns:repeat(2,1fr)}}
+.cat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 14px;text-align:center;text-decoration:none;transition:transform .16s,box-shadow .16s}
+.cat:hover{transform:translateY(-3px);box-shadow:0 18px 36px -28px rgba(15,122,67,.7)}
+.cat .ic{width:46px;height:46px;margin:0 auto 10px;border-radius:14px;background:var(--lime);display:grid;place-items:center}
+.cat .ic svg{width:24px;height:24px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cat b{display:block;font-size:15px}
+.cat span{font-size:12.5px;color:var(--muted)}
+.deals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+@media(max-width:820px){.deals{grid-template-columns:1fr}}
+.deal{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;position:relative;overflow:hidden}
+.deal .save{position:absolute;top:14px;left:14px;background:var(--yellow);color:#2b1f00;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px}
+.deal h3{font-size:16.5px;margin-bottom:4px}
+.deal p{font-size:13.5px;color:var(--muted);min-height:40px}
+.deal .price{margin-top:10px;display:flex;align-items:baseline;gap:8px}
+.deal .price b{font-size:23px;color:var(--green);font-variant-numeric:tabular-nums}
+.deal .price s{font-size:14px;color:#9aada2}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+@media(max-width:820px){.info{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.panel h3{font-size:17px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row:last-child{border:0}
+.row b{font-variant-numeric:tabular-nums}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:6px;background:var(--lime);border:1px solid #cfe8d8;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:700;color:var(--green2)}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.2)}
+.dot.off{background:#e05a4b;box-shadow:0 0 0 3px rgba(224,90,75,.16)}
+.dock{position:fixed;inset-inline:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,253,251,.95);backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;gap:8px}
+.dock .btn{flex:1;padding:13px 8px;font-size:14.5px;border-radius:13px}
+@media(min-width:641px){.dock{max-width:540px;margin:0 auto;border-radius:18px 18px 0 0;border:1px solid var(--line);border-bottom:0}}
+footer{padding:32px 0 26px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap in">
+    <a class="brand" href="#top"><span class="mark"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1.6 13H7.6L6 7zm2-3h8l1 3H7l1-3z"/></svg></span> أسواق البردي</a>
+    <nav class="nav"><a href="#cats">الأقسام</a><a href="#deals">العروض</a><a href="#visit">المواعيد</a></nav>
+    <a class="btn btn-green" style="margin-inline-start:auto;padding:9px 16px;font-size:14px" href="tel:+201208485732">اتصل</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h1>بقالتك كلها <em>على باب البيت</em></h1>
+        <p class="sub">خضار وفاكهة بتوصل في نفس اليوم، لحوم ودواجن طازة، وبقالة ومنظفات بأسعار السوق. اطلب على واتساب وإحنا نجهّز.</p>
+        <div class="btns">
+          <a class="btn btn-wa" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A3%D8%B3%D9%88%D8%A7%D9%82%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%8A">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1-1.9-.7-3.9-2.7-4.7-4.6-.2-.5-.4-1.1-.3-1.6.1-.5.7-1.4 1.2-1.6.3-.1.7-.1.9.1.2.1.9 1.6.9 1.8.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3 0 .6.4.7 1.4 1.7 2.2 2 .3.1.4.1.6-.1l.6-.6c.2-.2.4-.2.6-.1l1.7.8c.3.2.3.5.2.7z"/></svg>
+            اطلب على واتساب
+          </a>
+          <a class="btn btn-ghost" href="tel:+201208485732">اتصل بالفرع</a>
+        </div>
+        <div class="status"><span class="dot" id="liveDot"></span><span id="openChip">مفتوح الآن</span></div>
+      </div>
+      <div class="offercard">
+        <span class="tag">عرض الأسبوع</span>
+        <h3>سلة البيت بـ ٢٥٠ جنيه</h3>
+        <p>٥ كيلو خضار مشكلة + بيض + أرز + زيت — تكفي أسرة ٤ أفراد لأسبوع.</p>
+        <div class="price"><b>٢٥٠ ج</b><s>٣١٠ ج</s></div>
+        <a class="btn btn-yellow" style="margin-top:16px;width:100%" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%84%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%AA%20%D8%A8%D9%80250%20%D8%AC%D9%86%D9%8A%D9%87">اطلب السلة</a>
+      </div>
+    </div>
+    <div class="strip">
+      <div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="6.5" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg> توصيل مجاني فوق ٢٥٠ ج</div>
+      <div><svg viewBox="0 0 24 24"><path d="M12 3v18M7 8h10"/></svg> خضار بتوصل في نفس اليوم</div>
+      <div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> مش بنبيع حاجة قربت تخلص</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap" id="cats">
+  <span class="kicker">الأقسام</span>
+  <h2>كل حاجة في مكان واحد</h2>
+  <div class="cats">
+    <a class="cat" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AE%D8%B6%D8%A7%D8%B1%20%D9%88%D9%81%D8%A7%D9%83%D9%87%D8%A9"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21c5-2 7-6 7-11H5c0 5 2 9 7 11z"/><path d="M12 10V4"/></svg></span><b>خضار وفاكهة</b><span>طازة يوميًا</span></a>
+    <a class="cat" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%84%D8%AD%D9%88%D9%85%20%D9%88%D8%AF%D9%88%D8%A7%D8%AC%D9%86"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20 20 4M8 4h12v12"/></svg></span><b>لحوم ودواجن</b><span>بتقطيع حسب الطلب</span></a>
+    <a class="cat" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%82%D8%A7%D9%84%D8%A9"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 8h12v12H6zM9 8V5h6v3"/></svg></span><b>بقالة</b><span>أرز، زيت، معلبات</span></a>
+    <a class="cat" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D8%B8%D9%81%D8%A7%D8%AA"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6v3l3 5v9H6v-9l3-5z"/><path d="M9 14h6"/></svg></span><b>منظفات</b><span>للبيت والمطبخ</span></a>
+    <a class="cat" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 10c0-3 4-5 8-5s8 2 8 5v6H4z"/><path d="M8 10v6M12 10v6M16 10v6"/></svg></span><b>مخبوزات</b><span>عيش وفينو يوميًا</span></a>
+    <a class="cat" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B4%D8%B1%D9%88%D8%A8%D8%A7%D8%AA"><span class="ic"><svg viewBox="0 0 24 24"><path d="M7 4h10l-1 16H8L7 4z"/><path d="M7 9h10"/></svg></span><b>مشروبات</b><span>مياه وعصاير</span></a>
+    <a class="cat" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%AC%D9%85%D8%AF%D8%A7%D8%AA"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7l14 10M19 7 5 17"/></svg></span><b>مجمدات</b><span>خضار وفراخ</span></a>
+    <a class="cat" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D9%8A%D8%AA"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 9h16v11H4zM4 9l2-4h12l2 4"/><path d="M10 14h4"/></svg></span><b>مستلزمات البيت</b><span>أدوات وأكياس</span></a>
+  </div>
+</section>
+
+<section class="sec wrap" id="deals">
+  <span class="kicker">العروض</span>
+  <h2>عروض سارية لحد الجمعة</h2>
+  <p class="lead">الكميات محدودة، والعرض بيخلص لما الكمية تخلص.</p>
+  <div class="deals">
+    <div class="deal">
+      <span class="save">وفّر ٦٠ ج</span>
+      <h3>سلة البيت</h3>
+      <p>٥ كيلو خضار مشكلة + بيض + أرز + زيت</p>
+      <div class="price"><b>٢٥٠ ج</b><s>٣١٠ ج</s></div>
+    </div>
+    <div class="deal">
+      <span class="save">وفّر ٣٥ ج</span>
+      <h3>فرخة بلدي + كيلو بطاطس</h3>
+      <p>فرخة كاملة طازة متقطعة، وكيلو بطاطس</p>
+      <div class="price"><b>١٤٥ ج</b><s>١٨٠ ج</s></div>
+    </div>
+    <div class="deal">
+      <span class="save">وفّر ٤٠ ج</span>
+      <h3>باكيت منظفات</h3>
+      <p>سائل أطباق + كلور + صابون غسيل ٣ كيلو</p>
+      <div class="price"><b>١٦٠ ج</b><s>٢٠٠ ج</s></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap" id="visit">
+  <span class="kicker">المواعيد والتواصل</span>
+  <h2>تعالى الفرع أو اطلب</h2>
+  <div class="info">
+    <div class="panel">
+      <h3>مواعيد العمل</h3>
+      <div class="row"><span>السبت – الخميس</span><b>٨:٠٠ ص – ١٢:٠٠ م</b></div>
+      <div class="row"><span>الجمعة</span><b>٩:٠٠ ص – ١٢:٠٠ م</b></div>
+      <div class="row"><span>آخر أوردر للتوصيل</span><b>١١:٠٠ م</b></div>
+      <div class="row"><span>منطقة التوصيل</span><b>فيصل والهرم والدقي</b></div>
+      <div class="row"><span>الدفع</span><b>كاش عند الاستلام</b></div>
+    </div>
+    <div class="panel">
+      <h3>الفرع</h3>
+      <p style="color:var(--muted);font-size:15px">٢٤ شارع الملك فيصل، الجيزة — أمام مدخل المحطة، الدور الأرضي.</p>
+      <a class="btn btn-green" style="margin-top:16px" href="https://www.google.com/maps/search/?api=1&amp;query=30.0074,31.1816" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        الموقع على الخريطة
+      </a>
+      <p style="margin-top:14px;font-size:13.5px;color:var(--muted)">بنبعت لك صورة الفاتورة قبل التوصيل، ومفيش أي رسوم مخفية.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">أسواق البردي — نموذج تجريبي من تصميم <strong>عبدالله ناصر</strong>. الأسماء والأسعار للعرض فقط.</div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn-green" href="tel:+201208485732">اتصل</a>
+  <a class="btn btn-wa" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A3%D8%B3%D9%88%D8%A7%D9%82%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%8A">واتساب</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=30.0074,31.1816" target="_blank" rel="noopener">الموقع</a>
+</div>
+
+<script>
+(function(){
+  var d=new Date(), m=d.getHours()*60+d.getMinutes(), fri=d.getDay()===5;
+  var open=fri?540:480, close=1440;
+  var isOpen = m>=open && m<close;
+  var chip=document.getElementById('openChip'), dot=document.getElementById('liveDot');
+  if(!isOpen){ chip.textContent = fri?'مقفول دلوقتي · يفتح ٩ الصبح':'مقفول دلوقتي · يفتح ٨ الصبح'; dot.className='dot off'; }
+  else { chip.textContent='مفتوح الآن · لحد ١٢ بالليل'; }
+})();
+</script>
+</body>
+</html>
