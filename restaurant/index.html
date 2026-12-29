@@ -1,84 +1,161 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>مطعم دار القمر · مطعم مشويات</title><meta name="description" content="مطعم دار القمر · مطعم مشويات · المعادي">
-<meta name="theme-color" content="#fffaf4"><style>:root{--bg:#fffaf4;--ink:#1c1512;--dim:#6b5a50;--ac:#c2410c;--soft:#fbe7dc;--ln:#6b5a5033;--ln2:#f3ddd0;--card:#fbe7dc}
+<title>دار القمر · مطعم مصري في المعادي</title><meta name="description" content="مطعم دار القمر في المعادي: مشويات على الفحم، أكل بيتي مصري، منيو بالأسعار، وحجز ترابيزة.">
+<meta name="theme-color" content="#14100e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:17.5px;line-height:1.7;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#14100e;color:#f6efe6;font-family:"Cairo",-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.75;padding-bottom:96px;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
-h1{font-size:clamp(34px,9vw,62px);line-height:1.04;letter-spacing:-.045em}
-h2{font-size:clamp(24px,5.4vw,34px);line-height:1.15;letter-spacing:-.045em}
-h3{font-size:18px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
-p{margin:0;max-width:58ch;text-wrap:pretty}
-.w{max-width:940px;margin:0 auto;padding:0 20px}
-.card{border-radius:14px;border:1px solid var(--ln);background:var(--card);margin-top:-28px;position:relative;z-index:2}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:4px;background:var(--ac);color:var(--bg);font-weight:800;font-size:16.5px}
-.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ln2)}
-.btn svg{width:18px;height:18px;fill:currentColor}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.rib{background:var(--soft);font-size:12.5px;padding:7px 0;text-align:center;color:var(--ink)}
-.rib a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln);backdrop-filter:blur(8px)}
-.hd .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
-.bn{font-weight:800;font-size:17.5px;letter-spacing:-.045em}
-.bn span{display:block;font-size:12px;font-weight:600;color:var(--dim);letter-spacing:0}
-.nv{display:flex;gap:4px;overflow-x:auto;padding:0 0 9px;scrollbar-width:none}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.02em;font-weight:900;text-wrap:balance}
+h1{font-size:clamp(34px,9vw,58px);font-family:"Cairo",serif}
+h2{font-size:clamp(23px,5.6vw,32px)}
+h3{font-size:18px;line-height:1.4}
+p{margin:0;max-width:60ch;text-wrap:pretty}
+.w{max-width:960px;margin:0 auto;padding:0 18px}
+.rib{background:#c9563a;color:#fff;font-size:12.5px;font-weight:700;padding:7px 12px;text-align:center}
+.rib a{text-decoration:underline;text-underline-offset:3px}
+.hd{position:sticky;top:0;z-index:30;background:#14100eee;backdrop-filter:blur(12px);border-bottom:1px solid #f6efe614}
+.hd .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;flex-wrap:wrap;padding:6px 0}
+.bn{font-weight:900;font-size:20px;letter-spacing:-.02em;color:#f0c9a6}
+.bn small{display:block;font-size:11px;font-weight:700;color:#a2938a;letter-spacing:.12em}
+.nv{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;width:100%;padding:2px 0 6px}
 .nv::-webkit-scrollbar{display:none}
-.nv a{font-size:14px;font-weight:700;padding:7px 11px;border-radius:100px;white-space:nowrap;color:var(--dim)}
-.nv a[aria-current]{background:var(--ac);color:var(--bg)}
-.kick{font-size:12.5px;font-weight:800;color:var(--ac);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
-.sub{font-size:17.5px;line-height:1.72;color:var(--dim);margin-top:15px;max-width:50ch}
-section{padding:clamp(30px,6vw,54px) 0}
-.sec-ln{border-top:1px solid var(--ln)}
-.rows .r{display:grid;grid-template-columns:1fr auto;gap:3px 14px;padding:14px 0;border-bottom:1px solid var(--ln);align-items:baseline}
-.rows .r span{grid-column:1/-1;font-size:15.5px;color:var(--dim);line-height:1.6}
-.rows .r i{font-style:normal;font-weight:800;color:var(--ac);font-size:16px;white-space:nowrap}
-.two{display:grid;gap:24px}
-@media(min-width:720px){.two{grid-template-columns:1fr 1fr}}
-.hrs div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--ln2);font-size:16px}
-.hl{display:grid;gap:12px}
-@media(min-width:700px){.hl.c3{grid-template-columns:repeat(3,1fr)}.hl.c2{grid-template-columns:repeat(2,1fr)}}
-.hl > div{padding:16px 18px}
-.hl b{display:block;font-size:16.5px}
-.hl span{display:block;font-size:15px;color:var(--dim);margin-top:5px;line-height:1.6}
-.ft{border-top:1px solid var(--ln);padding:26px 0 34px;font-size:14.5px;color:var(--dim);line-height:1.85}
-.ft b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:6px}
-.ftm .cols{display:grid;gap:18px}
-@media(min-width:720px){.ftm .cols{grid-template-columns:1.4fr 1fr 1fr}}
-.ftc{background:var(--ink);color:var(--bg);padding:34px 0 38px}
-.ftc h2{color:var(--bg)}
-.ftc p{color:var(--bg);opacity:.85}
-.ftc .btn{background:var(--ac);color:var(--ink);margin-top:18px}
-.fts{background:var(--soft);padding:16px 0;font-size:13.5px;text-align:center;color:var(--dim)}
+.nv a{font-size:14px;font-weight:700;padding:7px 12px;border-radius:3px;white-space:nowrap;color:#cbbdb2}
+.nv a[aria-current]{background:#c9563a;color:#fff}
+@media(min-width:760px){.nv{width:auto;padding:0}.hd .in{flex-wrap:nowrap}}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 20px;background:#c9563a;color:#fff;font-weight:900;font-size:16px;border:1.5px solid #c9563a;border-radius:3px;cursor:pointer}
+.btn.o{background:transparent;color:#f6efe6;border-color:#f6efe633}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+section{padding:clamp(28px,6vw,50px) 0;border-top:1px solid #f6efe612}
+.hero{padding:clamp(24px,6vw,48px) 0 clamp(26px,6vw,46px)}
+.hero .g{display:grid;gap:20px}
+@media(min-width:820px){.hero .g{grid-template-columns:1.25fr .75fr;align-items:center}}
+.kick{font-size:12.5px;font-weight:900;letter-spacing:.16em;color:#e0a15c;text-transform:uppercase;margin-bottom:12px}
+.sub{font-size:17.5px;line-height:1.85;color:#bcaea3;margin-top:16px}
+.plate{background:linear-gradient(160deg,#241a16,#1a1310);border:1px solid #f6efe614;border-radius:6px;padding:22px;text-align:center}
+.plate b{display:block;font-size:15px;color:#e0a15c;font-weight:800;letter-spacing:.06em}
+.plate span{display:block;font-size:13.5px;color:#a2938a;margin-top:8px}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+.sec-h em{font-style:normal;font-size:13px;font-weight:900;color:#e0a15c;letter-spacing:.1em}
+.sec-h h2{flex:1}
+.sec-h span{font-size:13.5px;color:#a2938a;font-weight:700;white-space:nowrap}
+/* tabs */
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin-bottom:16px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;font-family:inherit;font-size:14.5px;font-weight:800;padding:10px 16px;border-radius:3px;border:1px solid #f6efe61f;background:transparent;color:#cbbdb2;cursor:pointer}
+.tabs button[aria-selected=true]{background:#f6efe6;color:#14100e;border-color:#f6efe6}
+.panel[hidden]{display:none}
+.dish{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:14px 0;border-bottom:1px dashed #f6efe61f;align-items:baseline}
+.dish b{font-size:16.5px;font-weight:800}
+.dish .d{grid-column:1/-1;font-size:14.5px;color:#a2938a;line-height:1.65}
+.dish .p{font-size:17px;font-weight:900;color:#f0c9a6;white-space:nowrap}
+.dish .p small{font-size:11.5px;color:#a2938a;font-weight:700;display:block;text-align:left}
+.hot{display:inline-block;font-size:10.5px;font-weight:900;color:#14100e;background:#e0a15c;border-radius:2px;padding:1px 6px;margin-inline-start:6px;vertical-align:middle}
+.two{display:grid;gap:22px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.card{background:#1c1512;border:1px solid #f6efe614;border-radius:5px;padding:18px}
+.muted{color:#bcaea3;font-size:15.5px;line-height:1.8}
+.hrs div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed #f6efe61f;font-size:15.5px}
+form{display:grid;gap:12px}
+label{display:block;font-size:13.5px;font-weight:800;color:#cbbdb2;margin-bottom:5px}
+input,select,textarea{width:100%;padding:13px 14px;background:#14100e;border:1px solid #f6efe626;border-radius:4px;color:#f6efe6;font-family:inherit;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#c9563a}
+.note{font-size:13px;color:#8e8078;line-height:1.7}
+.band{background:#c9563a;color:#fff;border-radius:5px;padding:22px 18px;margin-top:22px}
+.band p{color:#ffe9dc}
+.band .btn{background:#14100e;color:#f6efe6;border-color:#14100e;margin-top:14px}
+footer{border-top:1px solid #f6efe614;padding:26px 0 34px;font-size:14px;color:#8e8078}
+footer b{color:#cbbdb2}
+.fl{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.fl a{font-weight:700;color:#cbbdb2;border-bottom:1px solid #f6efe626}
+.wa{position:fixed;inset-inline-start:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:40;box-shadow:0 8px 24px #0009}
+.wa svg{width:28px;height:28px;fill:#fff}
+</style></head><body>
+<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأسعار تجريبية</div><header class="hd"><div class="w in">
+<a href="index.html" class="bn">دار القمر<small>مطعم مصري · المعادي</small></a>
+<nav class="nv"><a href="index.html" aria-current="page">الرئيسية</a><a href="menu.html">المنيو</a><a href="reserve.html">حجز ترابيزة</a><a href="contact.html">تواصل</a></nav></div></header>
+<section class="hero"><div class="w">
+<div class="kick">مطعم مصري · من 2011</div>
+<h1>أكل بيتي،<br>على الفحم.</h1>
+<p class="sub">مطبخ مصري بيعمل الأكل من الأول كل يوم: طواجن على النار، مشويات على الفحم، وخضار السوق. الترابيزة بتتحجز قبلها، والمطبخ بيقفل 11:30 بالليل.</p>
+<div class="acts"><a class="btn" href="menu.html">شوف المنيو</a><a class="btn o" href="reserve.html">احجز ترابيزة</a></div>
+</div></section>
 
-.promo{background:var(--ac);color:var(--bg);font-size:13.5px;font-weight:700;text-align:center;padding:8px 14px}
+<section><div class="w">
+<div class="sec-h"><em>01</em><h2>النهاردة في المطعم</h2><span>بيتغير كل يوم</span></div>
+<div class="two">
+<div class="card"><h3>طبق اليوم</h3><p class="muted">ورق عنب بالكوارع، مع رز بالشعرية وسلطة خضرا. بيخلص بدري، فلو جاي عليه كلمنا قبلها.</p></div>
+<div class="card"><h3>عرض الغدا</h3><p class="muted">من 1 لـ 4 العصر: طبق رئيسي + شوربة + مشروب بـ 145 جنيه بدل 190.</p></div>
+</div>
+</div></section>
 
-.sig{margin:26px 0;padding:18px 18px 14px;border:1px solid var(--ln);border-radius:14px;background:var(--card)}
-.sig b{display:block;font-size:17px;margin-bottom:10px}
-.sig p{font-size:15.5px;color:var(--dim);margin-top:10px;max-width:52ch}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
-.chips span{border:1px solid var(--ln2);border-radius:100px;padding:7px 14px;font-size:15px;font-weight:700}
-.tt{width:100%;border-collapse:collapse;font-size:15.5px}
-.tt th,.tt td{text-align:start;padding:9px 6px;border-bottom:1px solid var(--ln)}
-.tt th{font-size:13.5px;color:var(--dim);font-weight:700}
-.tk{overflow:hidden;background:var(--ink);color:var(--bg);font-size:14px;padding:9px 0}
-.tkin{white-space:nowrap;animation:tkm 22s linear infinite}
-@keyframes tkm{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.gg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.gg > div{border-radius:10px;min-height:86px;display:flex;align-items:flex-end;padding:10px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--ac),var(--ink))}
-.gg .g1{grid-column:span 2;min-height:110px}
-.gg .g5{grid-column:span 2}
-.ba{position:relative;height:170px;border-radius:12px;overflow:hidden;margin-bottom:8px}
-.ba-after,.ba-before{position:absolute;inset:0}
-.ba-after{background:linear-gradient(120deg,#cfd6dd,#8d99a6)}
-.ba-before{width:55%;background:linear-gradient(120deg,var(--ac),var(--ink));border-inline-end:3px solid #fff}
-.ba input{position:absolute;inset-inline:0;bottom:8px;width:100%}
-.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
-.tb{border:1px solid var(--ln2);background:transparent;color:var(--dim);font-family:inherit;font-size:14.5px;font-weight:700;padding:7px 14px;border-radius:100px;cursor:pointer}
-.tb.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
-.ebar{position:fixed;inset-inline:0;bottom:0;z-index:40;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;font-size:15px}
-.ebar a{background:var(--ac);color:var(--ink);font-weight:800;padding:10px 16px;border-radius:8px}
-body:has(.ebar){padding-bottom:64px}
-</style></head><body class="">
-<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام تجريبية</div><header class="hd"><div class="promo">النهاردة: مشويات مشكلة لشخصين بـ ٧٥٠ جنيه</div><div class="w"><div class="in"><a class="bn" href="index.html">مطعم دار القمر<span>مطعم مشويات · المعادي</span></a><a class="btn" style="padding:10px 15px;font-size:15px" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%82%D9%85%D8%B1">واتساب</a></div><nav class="nv"><a href="index.html" aria-current="page">الرئيسية</a><a href="menu.html">المنيو</a><a href="about.html">عن المحل</a><a href="contact.html">تواصل</a></nav></div></header><main><section class="bleed" style="background:#c2410c;color:#fffaf4;padding:clamp(90px,18vw,140px) 0 clamp(40px,8vw,64px)"><div class="w"><div class="kick" style="color:#fffaf4;opacity:.85">مطعم مشويات · المعادي</div><h1 style="color:#fffaf4">مطعم دار القمر</h1><p class="sub" style="color:#fffaf4;opacity:.9">مطعم مشويات في المعادي، فتح من ٢٠١٨. الشغل كله على الفحم، واللحمة بتتقطّع كل يوم. الحجز مش لازم، بس الواتساب أسرع.</p><div class="acts"><a class="btn" style="background:#fffaf4;color:#1c1512" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B">احجز طاولة</a></div></div></section><section class="sec-ln"><div class="w"><h2>المنيو والأسعار</h2><div class="rows" style="margin-top:12px"><div class="r"><b>مشويات مشكلة</b><i>450</i><span>لحمة وكفتة وفراخ على الفحم، مع أرز وسلطات.</span></div><div class="r"><b>طاجن</b><i>280</i><span>طواجن فرن باللحمة أو الفراخ.</span></div><div class="r"><b>مقبلات</b><i>60</i><span>طحينة، بابا غنوج، وسلطة بلدي.</span></div><div class="r"><b>حلويات</b><i>90</i><span>أم علي وكنافة.</span></div></div></div></section><div class="sig"><b>احجز ميعادك</b><div class="chips"><span>٧:٣٠ م</span><span>٨:٠٠ م</span><span>٨:٣٠ م</span><span>٩:٠٠ م</span><span>٩:٣٠ م</span></div><p>الطاولة بتتحجز لمدة ساعتين، وبنأكدها على واتساب.</p></div></main><footer class="ftc"><div class="w"><h2>احجز طاولة</h2><p>ابعت رسالة على واتساب، والرد في نفس اليوم.</p><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B">واتساب</a><div style="margin-top:22px;font-size:14px;opacity:.8">مطعم دار القمر · ٩ شارع ٩، المعادي · <bdi dir="ltr">0120 848 5732</bdi></div><div style="margin-top:8px;font-size:13px;opacity:.7">نموذج من شغل <a href="../index.html" style="text-decoration:underline">عبدالله ناصر</a></div></div></footer>
+<section><div class="w">
+<div class="sec-h"><em>02</em><h2>من المنيو</h2><span><a href="menu.html" style="color:#e0a15c">المنيو كامل</a></span></div>
+<div class="card">
+<div class="dish"><b>كباب بلدي<span class="hot">الأكثر طلبًا</span></b><span class="p">190<small>جنيه</small></span><span class="d">ربع كيلو كباب على الفحم، مع أرز أو عيش بلدي.</span></div>
+<div class="dish"><b>فرخة مشوية نص</b><span class="p">150<small>جنيه</small></span><span class="d">نص فرخة متبلة ومشوية، مع تومية وبطاطس.</span></div>
+<div class="dish"><b>سمك بلطي مشوي</b><span class="p">175<small>جنيه</small></span><span class="d">سمكة كاملة على الفحم، مع أرز صيادية وسلطة.</span></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<div class="sec-h"><em>03</em><h2>احجز ترابيزة</h2><span>من غير مكالمات</span></div>
+<div class="two">
+<div class="card">
+<h3>الحجز</h3>
+<p class="muted">بنجهز الترابيزة على الميعاد اللي تختاره، وبنتأكد الحجز على واتساب في نفس اليوم. لو العدد أكثر من 8، كلمنا قبلها بيوم.</p>
+<div class="hrs" style="margin-top:12px">
+<div><b>الغدا</b><span>1:00 م – 5:00 م</span></div>
+<div><b>العشا</b><span>7:00 م – 12:00 م</span></div>
+<div><b>آخر أوردر</b><span>11:30 م</span></div>
+</div>
+</div>
+<div class="card">
+<form id="rf">
+<div><label for="nm">الاسم</label><input id="nm" required placeholder="اسمك"></div>
+<div><label for="ph">الموبايل</label><input id="ph" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+<div><label for="pp">عدد الأفراد</label><select id="pp"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+<div><label for="dd">اليوم</label><input id="dd" type="date" required></div>
+<div><label for="tt">الميعاد</label><select id="tt"><option>1:00 م</option><option>2:00 م</option><option>3:00 م</option><option>4:00 م</option><option>7:00 م</option><option>8:00 م</option><option>9:00 م</option><option>10:00 م</option><option>11:00 م</option></select></div>
+<button class="btn" type="submit">ابعت الحجز على واتساب</button>
+</form>
+</div>
+</div></div></section>
+
+<section><div class="w">
+<div class="sec-h"><em>04</em><h2>المكان والمواعيد</h2></div>
+<div class="two">
+<div class="card hrs">
+<div><b>السبت – الخميس</b><span>12:00 م – 12:00 م</span></div>
+<div><b>الجمعة</b><span>1:00 م – 12:00 م</span></div>
+<div><b>العنوان</b><span>شارع 9، المعادي، القاهرة</span></div>
+<div><b>الموبايل</b><span>0120 848 5732</span></div>
+</div>
+<div class="card">
+<h3>إزاي توصل</h3>
+<p class="muted">على بعد 5 دقايق من مترو المعادي. فيه ترابيزات برة في الحوش، والفرع بيسع 60 فرد في الدورين.</p>
+<div class="acts"><a class="btn o" href="https://maps.google.com/?q=Maadi+Cairo" target="_blank" rel="noopener">افتح الخريطة</a><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%B7%D8%B9%D9%85">اسأل على واتساب</a></div>
+</div>
+</div></div></section>
+<script>
+(function(){
+document.getElementById('rf').addEventListener('submit',function(e){
+ e.preventDefault();
+ var t='حجز ترابيزة - دار القمر\n\nالاسم: '+document.getElementById('nm').value.trim()+
+  '\nالموبايل: '+document.getElementById('ph').value.trim()+
+  '\nالعدد: '+document.getElementById('pp').value+
+  '\nاليوم: '+document.getElementById('dd').value+
+  '\nالميعاد: '+document.getElementById('tt').value;
+ window.open('https://wa.me/201208485732?text='+encodeURIComponent(t),'_blank');
+});
+})();
+</script><footer><div class="w">
+<b>دار القمر</b> · مطعم مصري · شارع 9، المعادي، القاهرة · 0120 848 5732
+<div class="fl"><a href="menu.html">المنيو</a><a href="reserve.html">حجز ترابيزة</a><a href="contact.html">تواصل</a></div>
+<div>نموذج من شغل <a href="../index.html">عبدالله ناصر</a>. الأسماء والأسعار والأرقام تجريبية.</div>
+</div></footer>
+<a class="wa" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A%D8%B2%D8%A9" aria-label="واتساب">
+<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.1-.3 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5s-.7-1.6-.9-2.2-.4-.5-.5-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4 5 5 0 0 0 3.1.6 2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.2-.2-.5-.4Z"/></svg></a></body></html>
