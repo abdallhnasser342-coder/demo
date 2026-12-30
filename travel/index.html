@@ -1,94 +1,112 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>سفر · وكالة سفريات</title><meta name="description" content="سفر · وكالة سفريات · وسط البلد">
-<meta name="theme-color" content="#f8f5fd"><style>:root{--bg:#f8f5fd;--ink:#221340;--dim:#5c4a72;--ac:#7c3aed;--soft:#ece3fa;--ln:#5c4a7233;--ln2:#e0d3f5;--card:#ece3fa}
+<title>سفر · رحلات وسفريات</title><meta name="description" content="سفر: رحلات شرم الشيخ والساحل وأسوان بأسعار للفرد وبرنامج يوم بيوم.">
+<meta name="theme-color" content="#eff8fb">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:17.5px;line-height:1.7;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#eff8fb;color:#0c2733;font-family:"IBM Plex Sans Arabic",-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.75;padding-bottom:96px;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
-h1{font-size:clamp(34px,9vw,62px);line-height:1.04;letter-spacing:-.045em}
-h2{font-size:clamp(24px,5.4vw,34px);line-height:1.15;letter-spacing:-.045em}
-h3{font-size:18px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
-p{margin:0;max-width:58ch;text-wrap:pretty}
-.w{max-width:940px;margin:0 auto;padding:0 20px}
-.card{border-radius:14px;border:1px solid var(--ln);background:var(--card);margin-top:-28px;position:relative;z-index:2}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:100px;background:var(--ac);color:var(--bg);font-weight:800;font-size:16.5px}
-.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ln2)}
-.btn svg{width:18px;height:18px;fill:currentColor}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.rib{background:var(--soft);font-size:12.5px;padding:7px 0;text-align:center;color:var(--ink)}
-.rib a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln);backdrop-filter:blur(8px)}
-.hd .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
-.bn{font-weight:800;font-size:17.5px;letter-spacing:-.045em}
-.bn span{display:block;font-size:12px;font-weight:600;color:var(--dim);letter-spacing:0}
-.nv{display:flex;gap:4px;overflow-x:auto;padding:0 0 9px;scrollbar-width:none}
+img,svg{max-width:100%}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.02em;font-weight:900;text-wrap:balance;font-family:"plex",sans-serif}
+h1{font-size:clamp(32px,8.6vw,56px)}
+h2{font-size:clamp(22px,5.4vw,31px)}
+h3{font-size:18px;line-height:1.4}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+.w{max-width:960px;margin:0 auto;padding:0 18px}
+.wide{max-width:1120px;margin:0 auto;padding:0 18px}
+.rib{background:#0b4a63;color:#ffffff;font-size:12.5px;font-weight:700;padding:7px 12px;text-align:center}
+.rib a{text-decoration:underline;text-underline-offset:3px}
+.hd{position:sticky;top:0;z-index:30;background:#eff8fbee;backdrop-filter:blur(12px);border-bottom:1px solid #d8ecf3}
+.hd .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;flex-wrap:wrap;padding:6px 0}
+.bn{font-weight:900;font-size:20px;letter-spacing:-.02em;color:#0b4a63}
+.bn small{display:block;font-size:11px;font-weight:700;color:#527080;letter-spacing:.1em}
+.nv{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;width:100%;padding:2px 0 6px}
 .nv::-webkit-scrollbar{display:none}
-.nv a{font-size:14px;font-weight:700;padding:7px 11px;border-radius:100px;white-space:nowrap;color:var(--dim)}
-.nv a[aria-current]{background:var(--ac);color:var(--bg)}
-.kick{font-size:12.5px;font-weight:800;color:var(--ac);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
-.sub{font-size:17.5px;line-height:1.72;color:var(--dim);margin-top:15px;max-width:50ch}
-section{padding:clamp(30px,6vw,54px) 0}
-.sec-ln{border-top:1px solid var(--ln)}
-.rows .r{display:grid;grid-template-columns:1fr auto;gap:3px 14px;padding:14px 0;border-bottom:1px solid var(--ln);align-items:baseline}
-.rows .r span{grid-column:1/-1;font-size:15.5px;color:var(--dim);line-height:1.6}
-.rows .r i{font-style:normal;font-weight:800;color:var(--ac);font-size:16px;white-space:nowrap}
-.two{display:grid;gap:24px}
-@media(min-width:720px){.two{grid-template-columns:1fr 1fr}}
-.hrs div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--ln2);font-size:16px}
-.hl{display:grid;gap:12px}
-@media(min-width:700px){.hl.c3{grid-template-columns:repeat(3,1fr)}.hl.c2{grid-template-columns:repeat(2,1fr)}}
-.hl > div{padding:16px 18px}
-.hl b{display:block;font-size:16.5px}
-.hl span{display:block;font-size:15px;color:var(--dim);margin-top:5px;line-height:1.6}
-.ft{border-top:1px solid var(--ln);padding:26px 0 34px;font-size:14.5px;color:var(--dim);line-height:1.85}
-.ft b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:6px}
-.ftm .cols{display:grid;gap:18px}
-@media(min-width:720px){.ftm .cols{grid-template-columns:1.4fr 1fr 1fr}}
-.ftc{background:var(--ink);color:var(--bg);padding:34px 0 38px}
-.ftc h2{color:var(--bg)}
-.ftc p{color:var(--bg);opacity:.85}
-.ftc .btn{background:var(--ac);color:var(--ink);margin-top:18px}
-.fts{background:var(--soft);padding:16px 0;font-size:13.5px;text-align:center;color:var(--dim)}
+.nv a{font-size:14px;font-weight:700;padding:7px 12px;border-radius:10px;white-space:nowrap;color:#527080}
+.nv a[aria-current]{background:#0b4a63;color:#ffffff}
+@media(min-width:760px){.nv{width:auto;padding:0}.hd .in{flex-wrap:nowrap}}
+.hd.center .in{flex-direction:column;gap:8px;padding:10px 0}
+.hd.center .nv{justify-content:center}
+.hd.stripe{background:#ffffff}
+.hd.stripe .bn{background:#0b4a63;color:#ffffff;padding:6px 12px;border-radius:10px;font-size:17px}
+.hd.stripe .bn small{color:#ffffff;opacity:.75}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;background:#0b4a63;color:#ffffff;font-weight:900;font-size:16px;border:1.5px solid #0b4a63;border-radius:10px;cursor:pointer}
+.btn.o{background:transparent;color:#0c2733;border-color:#bcdde8}
+.btn.s{background:#d97706;border-color:#d97706;color:#ffffff}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+section{padding:clamp(26px,5.6vw,48px) 0;border-top:1px solid #d8ecf3}
+.hero{padding:clamp(22px,5.4vw,44px) 0 clamp(24px,5vw,44px);border-top:0}
+.kick{font-size:12.5px;font-weight:900;letter-spacing:.16em;color:#d97706;text-transform:uppercase;margin-bottom:12px}
+.sub{font-size:17.5px;line-height:1.85;color:#527080;margin-top:16px}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+.sec-h em{font-style:normal;font-size:13px;font-weight:900;color:#d97706;letter-spacing:.1em}
+.sec-h h2{flex:1}
+.sec-h span{font-size:13.5px;color:#527080;font-weight:700;white-space:nowrap}
+.card{background:#ffffff;border:1px solid #d8ecf3;border-radius:10px;padding:18px}
+.muted{color:#527080;font-size:15.5px;line-height:1.8}
+.two{display:grid;gap:20px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.hrs div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed #d8ecf3;font-size:15.5px}
+.hrs div:last-child{border-bottom:0}
+form{display:grid;gap:12px}
+label{display:block;font-size:13.5px;font-weight:800;color:#527080;margin-bottom:5px}
+input,select,textarea{width:100%;padding:13px 14px;background:#eff8fb;border:1px solid #bcdde8;border-radius:10px;color:#0c2733;font-family:inherit;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#0b4a63}
+.note{font-size:13px;color:#527080;line-height:1.7;opacity:.85}
+.band{background:#0b4a63;color:#ffffff;border-radius:10px;padding:22px 18px;margin-top:22px}
+.band p{color:#ffffff;opacity:.9}
+.band .btn{background:#eff8fb;color:#0c2733;border-color:#eff8fb;margin-top:14px}
+footer{border-top:1px solid #d8ecf3;padding:26px 0 34px;font-size:14px;color:#527080}
+footer b{color:#0c2733}
+.fl{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.fl a{font-weight:700;border-bottom:1px solid #bcdde8}
+.wa{position:fixed;inset-inline-start:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:40;box-shadow:0 8px 24px #0009}
+.wa svg{width:28px;height:28px;fill:#fff}
+/* shared building blocks */
+.grid2{display:grid;gap:12px}
+@media(min-width:700px){.grid2{grid-template-columns:repeat(2,1fr)}}
+.grid3{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.rows .r{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:14px 0;border-bottom:1px dashed #d8ecf3;align-items:baseline}
+.rows .r b{font-size:16.5px;font-weight:800}
+.rows .r span{grid-column:1/-1;font-size:14.5px;color:#527080;line-height:1.7}
+.rows .r i{font-style:normal;font-weight:900;color:#d97706;white-space:nowrap;font-size:16px}
+.pill{display:inline-block;font-size:11.5px;font-weight:900;background:#d97706;color:#ffffff;border-radius:2px;padding:2px 8px;margin-inline-start:6px;vertical-align:middle}
+.tag{display:inline-block;font-size:12px;font-weight:800;color:#527080;border:1px solid #bcdde8;border-radius:20px;padding:4px 11px;margin:0 6px 6px 0}
 
-.hdt{position:relative;z-index:20;margin-bottom:-64px;padding:12px 0;background:rgba(0,0,0,.62);backdrop-filter:blur(10px)}
-body:has(.hdt) main > section:first-child{padding-top:clamp(86px,15vw,116px)}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
-.strip > div{padding:14px 10px;text-align:center;border-inline-start:1px solid var(--ln)}
-.strip > div:first-child{border-inline-start:0}
-.strip b{display:block;font-size:16px;font-weight:800}
-.strip span{display:block;font-size:13.5px;color:var(--dim);margin-top:3px}
-.hdt .in{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.hdt a{color:#fff}
-.hdt .nv2{display:flex;gap:14px;font-size:14.5px;font-weight:700;opacity:.92;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
-.hdt .nv2::-webkit-scrollbar{display:none}
-
-.sig{margin:26px 0;padding:18px 18px 14px;border:1px solid var(--ln);border-radius:14px;background:var(--card)}
-.sig b{display:block;font-size:17px;margin-bottom:10px}
-.sig p{font-size:15.5px;color:var(--dim);margin-top:10px;max-width:52ch}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
-.chips span{border:1px solid var(--ln2);border-radius:100px;padding:7px 14px;font-size:15px;font-weight:700}
-.tt{width:100%;border-collapse:collapse;font-size:15.5px}
-.tt th,.tt td{text-align:start;padding:9px 6px;border-bottom:1px solid var(--ln)}
-.tt th{font-size:13.5px;color:var(--dim);font-weight:700}
-.tk{overflow:hidden;background:var(--ink);color:var(--bg);font-size:14px;padding:9px 0}
-.tkin{white-space:nowrap;animation:tkm 22s linear infinite}
-@keyframes tkm{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.gg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.gg > div{border-radius:10px;min-height:86px;display:flex;align-items:flex-end;padding:10px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--ac),var(--ink))}
-.gg .g1{grid-column:span 2;min-height:110px}
-.gg .g5{grid-column:span 2}
-.ba{position:relative;height:170px;border-radius:12px;overflow:hidden;margin-bottom:8px}
-.ba-after,.ba-before{position:absolute;inset:0}
-.ba-after{background:linear-gradient(120deg,#cfd6dd,#8d99a6)}
-.ba-before{width:55%;background:linear-gradient(120deg,var(--ac),var(--ink));border-inline-end:3px solid #fff}
-.ba input{position:absolute;inset-inline:0;bottom:8px;width:100%}
-.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
-.tb{border:1px solid var(--ln2);background:transparent;color:var(--dim);font-family:inherit;font-size:14.5px;font-weight:700;padding:7px 14px;border-radius:100px;cursor:pointer}
-.tb.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
-.ebar{position:fixed;inset-inline:0;bottom:0;z-index:40;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;font-size:15px}
-.ebar a{background:var(--ac);color:var(--ink);font-weight:800;padding:10px 16px;border-radius:8px}
-body:has(.ebar){padding-bottom:64px}
-</style></head><body class="">
-<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام تجريبية</div><header class="hdt"><div class="w in"><a class="bn" href="index.html" style="color:#fff">سفر<span style="color:rgba(255,255,255,.7)">وكالة سفريات</span></a><nav class="nv2"><a href="index.html" aria-current="page">الرئيسية</a><a href="services.html">الخدمات</a><a href="about.html">عن المحل</a><a href="contact.html">تواصل</a></nav></div></header><main><section class="hero"><div class="w"><div class="kick">وكالة سفريات · وسط البلد</div><h1>سفر</h1><p class="sub">سفر في وسط البلد. بنشتغل في وكالة سفريات، وكل حاجة بنقول سعرها قبل ما نبدأ. لو محتاج حاجة مش في القائمة، اسأل على واتساب.</p><div class="gg" style="margin-top:20px"><div class="g1">تذاكر طيران</div><div class="g2">تأشيرات</div><div class="g3">برامج رحلات</div></div><div class="acts"><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B">اسأل عن رحلة</a></div></div></section><section class="sec-ln"><div class="w"><h2>من شغلنا</h2><div class="gg" style="margin-top:14px"><div class="g1">تذاكر طيران</div><div class="g2">تأشيرات</div><div class="g3">برامج رحلات</div><div class="g4">تفاصيل</div><div class="g5">وسط البلد</div></div></div></section><div class="sig"><b>رحلات الشهر</b><div class="hl c3"><div class="card"><b>٥ أيام</b><span>شرم الشيخ · فندق ٤ نجوم · فطار وعشا</span><i style="color:var(--ac);font-style:normal;font-weight:800">١٢٠٠٠</i></div><div class="card"><b>٧ أيام</b><span>تركيا · إسطنبول · فطار</span><i style="color:var(--ac);font-style:normal;font-weight:800">٢٤٠٠٠</i></div><div class="card"><b>٤ أيام</b><span>الغردقة · أول إن كلوزيف</span><i style="color:var(--ac);font-style:normal;font-weight:800">٩٥٠٠</i></div></div></div></main><footer class="ftc"><div class="w"><h2>اسأل عن رحلة</h2><p>ابعت رسالة على واتساب، والرد في نفس اليوم.</p><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B">واتساب</a><div style="margin-top:22px;font-size:14px;opacity:.8">سفر · شارع طلعت حرب، وسط البلد · <bdi dir="ltr">0120 848 5732</bdi></div><div style="margin-top:8px;font-size:13px;opacity:.7">نموذج من شغل <a href="../index.html" style="text-decoration:underline">عبدالله ناصر</a></div></div></footer>
+.tps{display:grid;gap:10px}
+@media(min-width:760px){.tps{grid-template-columns:repeat(3,1fr)}}
+.tp{background:#fff;border:1px solid #d8ecf3;border-radius:10px;padding:14px;display:flex;flex-direction:column}
+.th{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.th b{font-size:15.5px;line-height:1.4}
+.pp{font-size:15px;font-weight:900;color:#0b4a63;white-space:nowrap}
+.pp small{display:block;font-size:10px;color:#527080;font-weight:700;text-align:left}
+.dur{display:inline-block;font-size:11.5px;font-weight:800;color:#d97706;margin-top:5px}
+.tp ul{list-style:none;margin:9px 0;padding:0}
+.tp li{font-size:12.5px;color:#527080;padding:4px 0;border-top:1px dashed #d8ecf3;line-height:1.5}
+.itin{margin:6px 0 10px}
+.itin summary{font-size:12.5px;font-weight:800;color:#0b4a63;cursor:pointer;list-style:none}
+.itin summary::-webkit-details-marker{display:none}
+.day{display:grid;grid-template-columns:auto 1fr;gap:8px;font-size:12px;color:#527080;padding:3px 0}
+.day b{color:#0c2733;font-weight:800}
+.tp .btn{padding:8px 12px;font-size:13px;margin-top:auto;justify-content:center}
+</style></head><body>
+<div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام والأسعار تجريبية</div>
+<header class="hd bar"><div class="w in">
+<a href="index.html" class="bn">سفر<small>سفريات ورحلات · القاهرة</small></a>
+<nav class="nv"><a href="index.html" aria-current="page">الرئيسية</a><a href="trips.html">الرحلات</a><a href="book.html">احجز</a></nav></div></header>
+<section class="hero"><div class="w">
+<div class="kick">سفريات في القاهرة · من 2014</div><h1>رحلات بسعر<br>واحد للفرد.</h1>
+<p class="sub">السعر للفرد في غرفة مزدوجة، وشامل الطيران أو الأتوبيس والإقامة والبرنامج. مفيش مصاريف بتظهر بعد الحجز.</p>
+<div class="acts"><a class="btn" href="trips.html">الرحلات</a><a class="btn o" href="book.html">احجز</a></div></div></section><section><div class="w"><div class="sec-h"><em>01</em><h2>رحلات متاحة</h2><span>3 رحلات</span></div><div class="tps"><div class="tp"><div class="th"><b>شرم الشيخ · 4 أيام</b><span class="pp">6,900<small>جنيه / فرد</small></span></div><span class="dur">4 أيام / 3 ليالي</span><ul><li>طيران داخلي ذهاب وعودة</li><li>فندق 4 نجوم شامل الفطار</li><li>رحلة سفاري + رحلة بحرية</li></ul><details class="itin"><summary>البرنامج يوم بيوم</summary><div class="day"><b>اليوم 1</b><span> وصول وسكن</span></div><div class="day"><b>اليوم 2</b><span> رحلة بحرية</span></div><div class="day"><b>اليوم 3</b><span> سفاري</span></div><div class="day"><b>اليوم 4</b><span> مغادرة</span></div></details><a class="btn o" href="book.html">احجز</a></div><div class="tp"><div class="th"><b>الساحل الشمالي · 3 أيام</b><span class="pp">5,400<small>جنيه / فرد</small></span></div><span class="dur">3 أيام / 2 ليالي</span><ul><li>أتوبيس مكيف</li><li>شاليه عائلي</li><li>فطار وعشا</li></ul><details class="itin"><summary>البرنامج يوم بيوم</summary><div class="day"><b>اليوم 1</b><span> تحرك ووصول</span></div><div class="day"><b>اليوم 2</b><span> يوم حر على البحر</span></div><div class="day"><b>اليوم 3</b><span> عودة</span></div></details><a class="btn o" href="book.html">احجز</a></div><div class="tp"><div class="th"><b>أسوان وأبو سمبل · 5 أيام</b><span class="pp">9,800<small>جنيه / فرد</small></span></div><span class="dur">5 أيام / 4 ليالي</span><ul><li>قطار نوم</li><li>فندق على النيل</li><li>زيارات أبو سمبل والمعابد</li></ul><details class="itin"><summary>البرنامج يوم بيوم</summary><div class="day"><b>اليوم 1</b><span> قطر</span></div><div class="day"><b>اليوم 2</b><span> وصول وأسوان</span></div><div class="day"><b>اليوم 3</b><span> أبو سمبل</span></div><div class="day"><b>اليوم 4</b><span> معابد</span></div><div class="day"><b>اليوم 5</b><span> عودة</span></div></details><a class="btn o" href="book.html">احجز</a></div></div></div></section>
+<footer><div class="w">
+<b>سفر</b> · سفريات ورحلات · القاهرة · شارع 9، المعادي، القاهرة · 0120 848 5732
+<div class="fl"><a href="index.html">الرئيسية</a><a href="trips.html">الرحلات</a><a href="book.html">احجز</a></div>
+<div>نموذج من شغل <a href="../index.html">عبدالله ناصر</a>. الأسماء والأرقام والمواعيد والأسعار تجريبية.</div>
+</div></footer>
+<a class="wa" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" aria-label="واتساب">
+<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.1-.3 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5s-.7-1.6-.9-2.2-.4-.5-.5-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4 5 5 0 0 0 3.1.6 2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.2-.2-.5-.4Z"/></svg></a>
+</body></html>
