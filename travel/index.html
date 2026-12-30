@@ -93,15 +93,36 @@ footer b{color:#0c2733}
 .day{display:grid;grid-template-columns:auto 1fr;gap:8px;font-size:12px;color:#527080;padding:3px 0}
 .day b{color:#0c2733;font-weight:800}
 .tp .btn{padding:8px 12px;font-size:13px;margin-top:auto;justify-content:center}
+
+.fs-tr{padding:14px 0 0}
+.fs-tr h1{font-size:20px;color:#0c2733}
+.hrow{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin-top:10px;padding-bottom:6px;scroll-snap-type:x mandatory}
+.hrow::-webkit-scrollbar{display:none}
+.hrow a{flex:0 0 72%;scroll-snap-align:start;border-radius:14px;overflow:hidden;border:1px solid #d8ecf3;background:#fff;color:inherit}
+@media(min-width:760px){.hrow a{flex:0 0 32%}}
+.hrow .im{aspect-ratio:4/3;position:relative;background:linear-gradient(160deg,#7fd0e6,#0b4a63)}
+.hrow .im::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#00000055)}
+.hrow .im b{position:absolute;bottom:8px;inset-inline-start:10px;color:#fff;font-size:15px;z-index:2}
+.hrow .in{padding:10px 11px 12px}
+.hrow .in span{display:block;font-size:11.5px;color:#527080}
+.hrow .in .p{font-size:14px;font-weight:900;color:#0b4a63;margin-top:5px}
+.hint2{font-size:11.5px;color:#527080;margin-top:2px}
 </style></head><body>
 <div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام والأسعار تجريبية</div>
 <header class="hd bar"><div class="w in">
 <a href="index.html" class="bn">سفر<small>سفريات ورحلات · القاهرة</small></a>
 <nav class="nv"><a href="index.html" aria-current="page">الرئيسية</a><a href="trips.html">الرحلات</a><a href="book.html">احجز</a></nav></div></header>
-<section class="hero"><div class="w">
-<div class="kick">سفريات في القاهرة · من 2014</div><h1>رحلات بسعر<br>واحد للفرد.</h1>
-<p class="sub">السعر للفرد في غرفة مزدوجة، وشامل الطيران أو الأتوبيس والإقامة والبرنامج. مفيش مصاريف بتظهر بعد الحجز.</p>
-<div class="acts"><a class="btn" href="trips.html">الرحلات</a><a class="btn o" href="book.html">احجز</a></div></div></section><section><div class="w"><div class="sec-h"><em>01</em><h2>رحلات متاحة</h2><span>3 رحلات</span></div><div class="tps"><div class="tp"><div class="th"><b>شرم الشيخ · 4 أيام</b><span class="pp">6,900<small>جنيه / فرد</small></span></div><span class="dur">4 أيام / 3 ليالي</span><ul><li>طيران داخلي ذهاب وعودة</li><li>فندق 4 نجوم شامل الفطار</li><li>رحلة سفاري + رحلة بحرية</li></ul><details class="itin"><summary>البرنامج يوم بيوم</summary><div class="day"><b>اليوم 1</b><span> وصول وسكن</span></div><div class="day"><b>اليوم 2</b><span> رحلة بحرية</span></div><div class="day"><b>اليوم 3</b><span> سفاري</span></div><div class="day"><b>اليوم 4</b><span> مغادرة</span></div></details><a class="btn o" href="book.html">احجز</a></div><div class="tp"><div class="th"><b>الساحل الشمالي · 3 أيام</b><span class="pp">5,400<small>جنيه / فرد</small></span></div><span class="dur">3 أيام / 2 ليالي</span><ul><li>أتوبيس مكيف</li><li>شاليه عائلي</li><li>فطار وعشا</li></ul><details class="itin"><summary>البرنامج يوم بيوم</summary><div class="day"><b>اليوم 1</b><span> تحرك ووصول</span></div><div class="day"><b>اليوم 2</b><span> يوم حر على البحر</span></div><div class="day"><b>اليوم 3</b><span> عودة</span></div></details><a class="btn o" href="book.html">احجز</a></div><div class="tp"><div class="th"><b>أسوان وأبو سمبل · 5 أيام</b><span class="pp">9,800<small>جنيه / فرد</small></span></div><span class="dur">5 أيام / 4 ليالي</span><ul><li>قطار نوم</li><li>فندق على النيل</li><li>زيارات أبو سمبل والمعابد</li></ul><details class="itin"><summary>البرنامج يوم بيوم</summary><div class="day"><b>اليوم 1</b><span> قطر</span></div><div class="day"><b>اليوم 2</b><span> وصول وأسوان</span></div><div class="day"><b>اليوم 3</b><span> أبو سمبل</span></div><div class="day"><b>اليوم 4</b><span> معابد</span></div><div class="day"><b>اليوم 5</b><span> عودة</span></div></details><a class="btn o" href="book.html">احجز</a></div></div></div></section>
+
+<div class="w"><div class="fs-tr">
+<h1>اختار وجهتك.</h1>
+<div class="hrow">
+<a href="trips.html"><span class="im"><b>شرم الشيخ</b></span><span class="in"><span>4 أيام / 3 ليالي · طيران وإقامة</span><span class="p">6,900 جنيه / فرد</span></span></a>
+<a href="trips.html"><span class="im"><b>الساحل الشمالي</b></span><span class="in"><span>3 أيام / 2 ليالي · أتوبيس وشاليه</span><span class="p">5,400 جنيه / فرد</span></span></a>
+<a href="trips.html"><span class="im"><b>أسوان وأبو سمبل</b></span><span class="in"><span>5 أيام / 4 ليالي · قطر نوم</span><span class="p">9,800 جنيه / فرد</span></span></a>
+</div>
+<p class="hint2">اسحب يمين وشمال لبقية الوجهات.</p>
+</div></div>
+<section><div class="w"><div class="sec-h"><em>01</em><h2>رحلات متاحة</h2><span>3 رحلات</span></div><div class="tps"><div class="tp"><div class="th"><b>شرم الشيخ · 4 أيام</b><span class="pp">6,900<small>جنيه / فرد</small></span></div><span class="dur">4 أيام / 3 ليالي</span><ul><li>طيران داخلي ذهاب وعودة</li><li>فندق 4 نجوم شامل الفطار</li><li>رحلة سفاري + رحلة بحرية</li></ul><details class="itin"><summary>البرنامج يوم بيوم</summary><div class="day"><b>اليوم 1</b><span> وصول وسكن</span></div><div class="day"><b>اليوم 2</b><span> رحلة بحرية</span></div><div class="day"><b>اليوم 3</b><span> سفاري</span></div><div class="day"><b>اليوم 4</b><span> مغادرة</span></div></details><a class="btn o" href="book.html">احجز</a></div><div class="tp"><div class="th"><b>الساحل الشمالي · 3 أيام</b><span class="pp">5,400<small>جنيه / فرد</small></span></div><span class="dur">3 أيام / 2 ليالي</span><ul><li>أتوبيس مكيف</li><li>شاليه عائلي</li><li>فطار وعشا</li></ul><details class="itin"><summary>البرنامج يوم بيوم</summary><div class="day"><b>اليوم 1</b><span> تحرك ووصول</span></div><div class="day"><b>اليوم 2</b><span> يوم حر على البحر</span></div><div class="day"><b>اليوم 3</b><span> عودة</span></div></details><a class="btn o" href="book.html">احجز</a></div><div class="tp"><div class="th"><b>أسوان وأبو سمبل · 5 أيام</b><span class="pp">9,800<small>جنيه / فرد</small></span></div><span class="dur">5 أيام / 4 ليالي</span><ul><li>قطار نوم</li><li>فندق على النيل</li><li>زيارات أبو سمبل والمعابد</li></ul><details class="itin"><summary>البرنامج يوم بيوم</summary><div class="day"><b>اليوم 1</b><span> قطر</span></div><div class="day"><b>اليوم 2</b><span> وصول وأسوان</span></div><div class="day"><b>اليوم 3</b><span> أبو سمبل</span></div><div class="day"><b>اليوم 4</b><span> معابد</span></div><div class="day"><b>اليوم 5</b><span> عودة</span></div></details><a class="btn o" href="book.html">احجز</a></div></div></div></section>
 <footer><div class="w">
 <b>سفر</b> · سفريات ورحلات · القاهرة · شارع 9، المعادي، القاهرة · 0120 848 5732
 <div class="fl"><a href="index.html">الرئيسية</a><a href="trips.html">الرحلات</a><a href="book.html">احجز</a></div>
