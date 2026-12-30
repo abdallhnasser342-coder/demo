@@ -92,15 +92,52 @@ footer b{color:#2b1d10}
 .chip input{position:absolute;opacity:0;width:0;height:0}
 .chip span{display:inline-block;font-size:13.5px;font-weight:800;padding:8px 12px;border:1px solid #e0cbb0;border-radius:20px;cursor:pointer}
 .chip input:checked+span{background:#8a5a2b;color:#fff;border-color:#8a5a2b}
+
+.fs-cf{padding:12px 0 0}
+.fs-cf h1{font-size:20px;color:#2b1d10}
+.mtabs{display:flex;gap:7px;margin-top:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.mtabs button{flex:0 0 auto;font-family:inherit;font-size:13.5px;font-weight:900;padding:9px 14px;border-radius:20px;border:1px solid #e0cbb0;background:#fff;color:#8a5a2b}
+.mtabs button.on{background:#8a5a2b;color:#fff;border-color:#8a5a2b}
+.mlist{margin-top:12px;background:#fff;border:1px solid #efe0cc;border-radius:12px;padding:4px 14px}
+.mlist .mi{display:flex;align-items:baseline;gap:8px;padding:11px 0;border-bottom:1px dashed #efe0cc}
+.mlist .mi:last-child{border-bottom:0}
+.mlist .n{font-size:15px;font-weight:800}
+.mlist .dt{flex:1;border-bottom:1px dotted #e0cbb0;transform:translateY(-3px)}
+.mlist .p{font-size:15px;font-weight:900;color:#8a5a2b}
+.mlist[hidden]{display:none}
 </style></head><body>
 <div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام والأسعار تجريبية</div>
 <header class="hd bar"><div class="w in">
 <a href="index.html" class="bn">قهوة 7<small>كافيه · المعادي</small></a>
 <nav class="nv"><a href="index.html" aria-current="page">الرئيسية</a><a href="menu.html">المنيو</a><a href="book.html">احجز ترابيزة</a><a href="contact.html">تواصل</a></nav></div></header>
-<section class="hero"><div class="w">
-<div class="kick">كافيه في المعادي · من 2020</div><h1>قهوة محمصة<br>على طول.</h1>
-<p class="sub">بنحمّص القهوة في الكافيه كل أسبوع، والمنيو صغير عن قصد: 7 أنواع ساخنة، 4 باردة، وحلويات بتتعمل كل يوم الصبح.</p>
-<div class="acts"><a class="btn" href="menu.html">المنيو</a><a class="btn o" href="book.html">احجز ترابيزة</a></div><div class="infos"><div><b>واي فاي</b><span>اسم الشبكة: Q7-Guest</span></div><div><b>بلكات</b><span>على كل ترابيزة</span></div><div><b>لحد 12 م</b><span>كل يوم</span></div></div></div></section><section><div class="w"><div class="sec-h"><em>01</em><h2>من المنيو</h2><span>أشهر 6</span></div><div class="card menu2"><div class="mi"><span class="mn">فلات وايت</span><span class="dots"></span><span class="mp">55</span></div><div class="mi"><span class="mn">لاتيه</span><span class="dots"></span><span class="mp">60</span></div><div class="mi"><span class="mn">كولد برو</span><span class="dots"></span><span class="mp">70</span></div><div class="mi"><span class="mn">شاي كرك</span><span class="dots"></span><span class="mp">40</span></div><div class="mi"><span class="mn">سينامون رول</span><span class="dots"></span><span class="mp">50</span></div><div class="mi"><span class="mn">تشيز كيك</span><span class="dots"></span><span class="mp">65</span></div></div><div class="acts"><a class="btn" href="menu.html">المنيو كامل</a></div></div></section><section><div class="w"><div class="sec-h"><em>02</em><h2>الشغل من الكافيه</h2></div><div class="grid2"><div class="card"><h3>كهربا وواي فاي</h3><p class="muted">كل ترابيزة فيها بلكة، والواي فاي سرعته 40 ميجا. الهدوء من 10 الصبح لـ 4 العصر.</p></div><div class="card"><h3>ترابيزات كبيرة</h3><p class="muted">4 ترابيزات بتسع 4 أفراد، وواحدة بتسع 6 للحجز.</p></div></div></div></section><section><div class="w"><div class="sec-h"><em>03</em><h2>المواعيد والمكان</h2></div><div class="two"><div class="card hrs"><div><b>كل يوم</b><span>8:00 ص – 12:00 م</span></div><div><b>المطبخ</b><span>لحد 11:00 م</span></div><div><b>العنوان</b><span>شارع 9، المعادي، القاهرة</span></div><div><b>الموبايل</b><span>0120 848 5732</span></div></div><div class="card"><h3>التحميص</h3><p class="muted">بنحمّص كل ثلاثاء. البن بيتباع في الكافيه، وتقدر تطلب تحميصك أخف أو أغمق.</p><div class="acts"><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D9%86">اسأل على واتساب</a></div></div></div></div></section>
+
+<div class="w"><div class="fs-cf">
+<h1>المنيو</h1>
+<div class="mtabs"><button class="on" data-t="t1">قهوة</button><button data-t="t2">باردة</button><button data-t="t3">حلويات</button><button data-t="t4">ساندوتشات</button></div>
+<div class="mlist" id="t1">
+<div class="mi"><span class="n">إسبريسو دوبل</span><span class="dt"></span><span class="p">45</span></div>
+<div class="mi"><span class="n">فلات وايت</span><span class="dt"></span><span class="p">55</span></div>
+<div class="mi"><span class="n">كابتشينو</span><span class="dt"></span><span class="p">55</span></div>
+<div class="mi"><span class="n">V60</span><span class="dt"></span><span class="p">65</span></div>
+</div>
+<div class="mlist" id="t2" hidden>
+<div class="mi"><span class="n">آيس لاتيه</span><span class="dt"></span><span class="p">65</span></div>
+<div class="mi"><span class="n">كولد برو</span><span class="dt"></span><span class="p">70</span></div>
+<div class="mi"><span class="n">آيس سبانيش</span><span class="dt"></span><span class="p">75</span></div>
+</div>
+<div class="mlist" id="t3" hidden>
+<div class="mi"><span class="n">سينامون رول</span><span class="dt"></span><span class="p">50</span></div>
+<div class="mi"><span class="n">تشيز كيك</span><span class="dt"></span><span class="p">65</span></div>
+<div class="mi"><span class="n">كرواسون جبنة</span><span class="dt"></span><span class="p">45</span></div>
+</div>
+<div class="mlist" id="t4" hidden>
+<div class="mi"><span class="n">كلوب ساندوتش</span><span class="dt"></span><span class="p">85</span></div>
+<div class="mi"><span class="n">تشيز تونة</span><span class="dt"></span><span class="p">70</span></div>
+<div class="mi"><span class="n">بيض وأفوكادو</span><span class="dt"></span><span class="p">75</span></div>
+</div>
+</div></div>
+<script>(function(){var b=document.querySelectorAll('.mtabs button');b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.classList.remove('on')});x.classList.add('on');document.querySelectorAll('.mlist').forEach(function(p){p.hidden=true});document.getElementById(x.dataset.t).hidden=false})})})();</script>
+<section><div class="w"><div class="sec-h"><em>01</em><h2>من المنيو</h2><span>أشهر 6</span></div><div class="card menu2"><div class="mi"><span class="mn">فلات وايت</span><span class="dots"></span><span class="mp">55</span></div><div class="mi"><span class="mn">لاتيه</span><span class="dots"></span><span class="mp">60</span></div><div class="mi"><span class="mn">كولد برو</span><span class="dots"></span><span class="mp">70</span></div><div class="mi"><span class="mn">شاي كرك</span><span class="dots"></span><span class="mp">40</span></div><div class="mi"><span class="mn">سينامون رول</span><span class="dots"></span><span class="mp">50</span></div><div class="mi"><span class="mn">تشيز كيك</span><span class="dots"></span><span class="mp">65</span></div></div><div class="acts"><a class="btn" href="menu.html">المنيو كامل</a></div></div></section><section><div class="w"><div class="sec-h"><em>02</em><h2>الشغل من الكافيه</h2></div><div class="grid2"><div class="card"><h3>كهربا وواي فاي</h3><p class="muted">كل ترابيزة فيها بلكة، والواي فاي سرعته 40 ميجا. الهدوء من 10 الصبح لـ 4 العصر.</p></div><div class="card"><h3>ترابيزات كبيرة</h3><p class="muted">4 ترابيزات بتسع 4 أفراد، وواحدة بتسع 6 للحجز.</p></div></div></div></section><section><div class="w"><div class="sec-h"><em>03</em><h2>المواعيد والمكان</h2></div><div class="two"><div class="card hrs"><div><b>كل يوم</b><span>8:00 ص – 12:00 م</span></div><div><b>المطبخ</b><span>لحد 11:00 م</span></div><div><b>العنوان</b><span>شارع 9، المعادي، القاهرة</span></div><div><b>الموبايل</b><span>0120 848 5732</span></div></div><div class="card"><h3>التحميص</h3><p class="muted">بنحمّص كل ثلاثاء. البن بيتباع في الكافيه، وتقدر تطلب تحميصك أخف أو أغمق.</p><div class="acts"><a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D9%86">اسأل على واتساب</a></div></div></div></div></section>
 <footer><div class="w">
 <b>قهوة 7</b> · كافيه · المعادي · شارع 9، المعادي، القاهرة · 0120 848 5732
 <div class="fl"><a href="index.html">الرئيسية</a><a href="menu.html">المنيو</a><a href="book.html">احجز ترابيزة</a><a href="contact.html">تواصل</a></div>
