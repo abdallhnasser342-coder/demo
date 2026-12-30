@@ -99,17 +99,48 @@ footer b{color:#102a22}
 .prod .pr{font-size:17px;font-weight:900;color:#17845f;white-space:nowrap}
 .prod .pr small{display:block;font-size:11px;color:#5b7a70;font-weight:700;text-align:left}
 .pill{display:inline-block;font-size:10.5px;font-weight:900;background:#17845f;color:#fff;border-radius:2px;padding:1px 6px;margin-inline-start:6px;vertical-align:middle}
+
+.fs-pharm{display:grid;gap:14px;padding:16px 0 8px}
+@media(min-width:820px){.fs-pharm{grid-template-columns:1fr 1fr;align-items:start}}
+.fs-pharm .up{background:#fff;border:1px solid #cfe3da;border-radius:14px;padding:18px;box-shadow:0 10px 30px #17845f12}
+.fs-pharm .up h1{font-size:clamp(26px,7vw,34px);color:#102a22}
+.fs-pharm .up p{font-size:15px;color:#5b7a70;margin-top:8px}
+.fs-pharm .drop{margin-top:14px;border:2px dashed #9ccdbb;border-radius:12px;padding:22px 14px;text-align:center;background:#f3faf6}
+.fs-pharm .drop b{display:block;font-size:16px;color:#17845f}
+.fs-pharm .drop span{display:block;font-size:12.5px;color:#5b7a70;margin-top:4px}
+.fs-pharm .up .btn{width:100%;justify-content:center;margin-top:12px}
+.fs-cats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.fs-cats a{background:#fff;border:1px solid #dcebe4;border-radius:12px;padding:12px;display:block}
+.fs-cats b{display:block;font-size:14px;color:#102a22}
+.fs-cats span{display:block;font-size:11.5px;color:#5b7a70;margin-top:3px}
+.fs-cats i{display:block;font-style:normal;font-size:11px;font-weight:800;color:#0b6b8a;margin-top:6px}
+.fs-pharm .lbl{font-size:12.5px;font-weight:900;color:#0b6b8a;margin-bottom:8px}
 </style></head><body>
 <div class="rib">نموذج تجريبي · من <a href="../index.html">نماذج عبدالله ناصر</a> · الأسماء والأرقام والأسعار تجريبية</div>
 <header class="hd stripe"><div class="w in">
 <a href="index.html" class="bn">صيدلية نوار<small>صيدلية · المعادي</small></a>
 <nav class="nv"><a href="index.html" aria-current="page">الرئيسية</a><a href="categories.html">الأقسام</a><a href="prescription.html">ابعت الروشتة</a><a href="contact.html">تواصل</a></nav></div></header>
-<section class="hero"><div class="w">
-<div class="kick">صيدلية في المعادي · من 2016</div><h1>روشتتك تتصرف<br>من غير ما تنزل.</h1>
-<p class="sub">ابعت صورة الروشتة على واتساب، الصيدلي بيراجعها ويقولك المتوفر والبديل والسعر، وتستلم من الفرع أو توصيل في المعادي في نفس اليوم.</p>
-<div class="acts"><a class="btn" href="prescription.html">ابعت الروشتة</a><a class="btn o" href="categories.html">الأقسام والأسعار</a></div><div class="trust"><div><b>30 دقيقة</b><span>متوسط الرد على الروشتة</span></div>
-<div><b>حتى 11 م</b><span>الصيدلية مفتوحة كل يوم</span></div>
-<div><b>المعادي</b><span>توصيل من 20 جنيه</span></div></div></div></section><section><div class="w"><div class="sec-h"><em>01</em><h2>الأقسام</h2><span>6 أقسام</span></div><div class="cats"><a class="cat" href="categories.html" style="border-top:3px solid #17845f"><b>أدوية بدون روشتة</b><span>مسكنات، خافض حرارة، فيتامينات، وأدوية البرد.</span><i>64 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #0b6b8a"><b>روشتة</b><span>بنصرف الروشتة بعد مراجعة الصيدلي، وبنقولك البديل لو مش متوفر.</span><i>41 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #a2622c"><b>عناية بالبشرة</b><span>غسول، مرطبات، واقي شمس، ومنتجات للبشرة الحساسة.</span><i>88 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #7b4fa8"><b>أطفال وأمهات</b><span>حفاضات، ألبان، مكملات، ومستلزمات الرضاعة.</span><i>52 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #b23a48"><b>مستلزمات طبية</b><span>أجهزة ضغط وسكر، شكائر، كمامات، وأدوات تعقيم.</span><i>27 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #2f7a3f"><b>عناية بالشعر</b><span>شامبو طبي، أمبولات، وزيوت، ومنتجات ضد التساقط.</span><i>33 صنف</i></a></div></div></section><section><div class="w"><div class="sec-h"><em>02</em><h2>إزاي بتشتغل</h2></div><div class="steps">
+
+<div class="w"><div class="fs-pharm">
+<div class="up">
+<h1>ارفع روشتتك،<br>والصيدلي يرد.</h1>
+<p>صوّر الروشتة وابعتها. بنقولك المتوفر والبديل والسعر قبل ما تجهز.</p>
+<div class="drop"><b>ارفع صورة الروشتة</b><span>JPG أو PNG · من الكاميرا أو من الجهاز</span></div>
+<a class="btn" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B1%D9%88%D8%B4%D8%AA%D8%A9%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B5%D8%B1%D9%81%D9%87%D8%A7">ابعت الروشتة على واتساب</a>
+</div>
+<div>
+<div class="lbl">أو دور على القسم</div>
+<div class="fs-cats">
+<a href="categories.html"><b>أدوية بدون روشتة</b><span>مسكنات وفيتامينات</span><i>64 صنف</i></a>
+<a href="categories.html"><b>روشتة</b><span>بعد مراجعة الصيدلي</span><i>41 صنف</i></a>
+<a href="categories.html"><b>عناية بالبشرة</b><span>غسول وواقي شمس</span><i>88 صنف</i></a>
+<a href="categories.html"><b>أطفال وأمهات</b><span>حفاضات وألبان</span><i>52 صنف</i></a>
+<a href="categories.html"><b>مستلزمات طبية</b><span>ضغط وسكر</span><i>27 صنف</i></a>
+<a href="categories.html"><b>عناية بالشعر</b><span>شامبو وأمبولات</span><i>33 صنف</i></a>
+</div>
+</div>
+</div></div>
+<section><div class="w"><div class="sec-h"><em>01</em><h2>الأقسام</h2><span>6 أقسام</span></div><div class="cats"><a class="cat" href="categories.html" style="border-top:3px solid #17845f"><b>أدوية بدون روشتة</b><span>مسكنات، خافض حرارة، فيتامينات، وأدوية البرد.</span><i>64 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #0b6b8a"><b>روشتة</b><span>بنصرف الروشتة بعد مراجعة الصيدلي، وبنقولك البديل لو مش متوفر.</span><i>41 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #a2622c"><b>عناية بالبشرة</b><span>غسول، مرطبات، واقي شمس، ومنتجات للبشرة الحساسة.</span><i>88 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #7b4fa8"><b>أطفال وأمهات</b><span>حفاضات، ألبان، مكملات، ومستلزمات الرضاعة.</span><i>52 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #b23a48"><b>مستلزمات طبية</b><span>أجهزة ضغط وسكر، شكائر، كمامات، وأدوات تعقيم.</span><i>27 صنف</i></a><a class="cat" href="categories.html" style="border-top:3px solid #2f7a3f"><b>عناية بالشعر</b><span>شامبو طبي، أمبولات، وزيوت، ومنتجات ضد التساقط.</span><i>33 صنف</i></a></div></div></section><section><div class="w"><div class="sec-h"><em>02</em><h2>إزاي بتشتغل</h2></div><div class="steps">
 <div class="st"><i>1</i><b>ابعت صورة الروشتة</b><span>صورة واضحة على واتساب، ومعاها اسمك وسنك لو الدوا للأطفال.</span></div>
 <div class="st"><i>2</i><b>الصيدلي بيراجع</b><span>بنقولك المتوفر، البديل لو مش موجود، والسعر النهائي قبل ما تجهز.</span></div>
 <div class="st"><i>3</i><b>استلم أو وصّل</b><span>تستلم من الفرع، أو توصيل لحد باب البيت في المعادي والمنيل.</span></div>
